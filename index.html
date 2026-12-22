@@ -18,12 +18,12 @@ repeating-linear-gradient(163deg,transparent 0 115px,#c6dfd00c 117px,#c6dfd018 1
 filter:blur(1px);animation:windDrift 24s ease-in-out infinite alternate}
 @keyframes windDrift{from{transform:translate3d(-2%,1%,0) rotate(-2deg)}to{transform:translate3d(2%,-1%,0) rotate(2deg)}}
 .wrap{width:min(1060px,calc(100% - 42px));margin:auto;position:relative;z-index:1}
-header{text-align:center;padding:150px 0 44px;border-bottom:1px solid #e8c77e99;margin-bottom:28px;position:relative}header:after{content:"✧  ─────────  ✧";display:block;color:var(--gold);font-size:13px;letter-spacing:.3em;margin:24px auto 0;opacity:.8}.eyebrow,.kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+header{text-align:center;padding:82px 0 44px;border-bottom:1px solid #e8c77e99;margin-bottom:28px;position:relative}header:after{content:"✧  ─────────  ✧";display:block;color:var(--gold);font-size:13px;letter-spacing:.3em;margin:24px auto 0;opacity:.8}.eyebrow,.kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
 h1,h2{font-family:Cinzel,Georgia,serif}h1{font-size:clamp(35px,7vw,68px);line-height:1.12;color:#f0dfb8;margin:14px 0;text-shadow:0 0 30px #a9d2b722}
 .subtitle{color:#c6d5cc;margin:0 auto;max-width:650px}.identity{display:inline-flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:24px;padding:10px 19px;border:1px solid #a9d2b766;border-radius:30px;background:#a9d2b710;color:#e3eadf;font-size:12px;letter-spacing:.1em}
 main{padding:12px 0 86px}.welcome{text-align:center;max-width:760px;margin:0 auto 42px;color:#d4d0c4;font-size:14px;line-height:2}
 .content-layout{display:flex;flex-direction:column;gap:22px;margin:28px 0 0}
-.sidebar{position:absolute;top:18px;left:0;right:0;display:flex;align-items:center;justify-content:flex-end;gap:12px;padding:10px 12px;border:1px solid #d6b66b99;border-radius:11px;background:linear-gradient(160deg,#1d2b29f5,#0d171bf5);box-shadow:0 12px 32px #0006,inset 0 0 25px #e8c77e09}
+.sidebar{position:fixed;top:18px;right:22px;left:auto;z-index:50;width:max-content;max-width:calc(100vw - 44px);display:flex;align-items:center;justify-content:flex-end;gap:12px;padding:10px 12px;border:1px solid #d6b66b99;border-radius:11px;background:linear-gradient(160deg,#1d2b29f5,#0d171bf5);box-shadow:0 12px 32px #0006,inset 0 0 25px #e8c77e09}
 .nav-title{font:600 10px Cinzel,serif;letter-spacing:.18em;color:var(--gold);white-space:nowrap}
 .tabs{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:7px;margin:0}
 .content-area{min-width:0}
@@ -38,7 +38,7 @@ h2{font-size:clamp(25px,3.4vw,34px);color:var(--gold);margin:12px 0 27px;padding
 .quote{margin-top:20px;padding:17px 20px;border-left:3px solid var(--gold);background:#e5c78b12;color:#e8dfc9;font:italic 15px/1.8 Georgia,serif}
 .traits{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.trait{padding:15px;border:1px solid #a9d2b733;border-radius:12px;background:#07101355}.trait b{display:block;color:var(--gold);font:600 11px Cinzel,serif;margin-bottom:5px}.trait span{font-size:12px;color:#c7d4cc}
 .hint{text-align:center;color:#8fa49a;font-size:11px;margin:18px 0 0}footer{text-align:center;padding:25px 0 40px;color:#8fa49a;font-size:10px;letter-spacing:.13em}
-@media(max-width:760px){.sidebar{position:relative;top:auto;left:auto;right:auto;align-items:flex-start;flex-direction:column;gap:10px;margin:14px auto 0}.tabs{justify-content:flex-start}.tab{font-size:9px;padding:9px 10px}.traits{grid-template-columns:1fr}header{padding-top:24px}}
+@media(max-width:760px){.sidebar{position:relative;top:auto;left:auto;right:auto;width:100%;max-width:100%;align-items:flex-start;flex-direction:column;gap:10px;margin:14px auto 0}.tabs{justify-content:flex-start}.tab{font-size:9px;padding:9px 10px}.traits{grid-template-columns:1fr}header{padding-top:24px}}
 </style></head>
 <body>
 <header><div class="wrap"><aside class="sidebar"><div class="nav-title">SOMMAIRE DU DOSSIER</div><div class="tabs" role="tablist" aria-label="Rubriques de candidature">
