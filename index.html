@@ -68,6 +68,61 @@ footer{border-top:1px solid #d6b66b66;position:relative}
 footer:before{content:"✧  ✦  ✧";display:block;color:#e8c77e;font-size:17px;letter-spacing:.5em;margin-bottom:12px}
 @media(max-width:760px){.sidebar{outline:0}.nav-title{border-right:0;border-bottom:1px solid #d6b66b66;width:100%}.panel{padding:34px 25px}.panel:before{inset:6px}}
 
+
+/* Refonte sobre : présentation institutionnelle et sobre */
+:root{--gold:#c9ad72;--gold-bright:#e5d3a6;--gold-line:#8d784d;--text:#e9e7df;--muted:#b7b5ac}
+body{background:linear-gradient(145deg,#111817 0%,#0b1112 58%,#121a17 100%);line-height:1.8}
+body:before{opacity:.055;background-size:42px 42px}
+body:after{display:none}
+.wrap{width:min(980px,calc(100% - 44px))}
+header{padding:178px 0 34px;border-bottom:1px solid #c9ad7244;margin-bottom:32px}
+header .wrap{padding:34px 30px 30px;border:1px solid #8d784d;border-radius:2px;outline:0;background:#111917;box-shadow:0 16px 38px #0005}
+header .wrap:before,header .wrap:after{display:none}
+header:after{content:"DOSSIER DE CANDIDATURE";font:500 10px Manrope,sans-serif;letter-spacing:.28em;color:#a99a78;margin-top:18px;opacity:.85}
+.eyebrow,.kicker{font-size:10px;letter-spacing:.19em;color:#c9ad72}
+h1{font-size:clamp(34px,5vw,56px);font-weight:600;letter-spacing:.025em;background:none;color:#e5d3a6;-webkit-text-fill-color:initial;text-shadow:none;filter:none;margin:17px 0}
+.subtitle{font-size:14px;color:#d0cec5;max-width:680px}
+.gold-motto{font:500 10px Manrope,sans-serif;letter-spacing:.2em;color:#a99a78;margin-top:17px;padding-top:13px}
+.gold-motto:before{display:none}
+.gold-motto:after{display:none}
+.gold-motto:before{content:"";position:absolute}
+.identity{display:flex;width:max-content;max-width:100%;margin:22px auto 0;padding:10px 20px;border:1px solid #8d784d;border-radius:2px;background:#171e1b;color:#e5d3a6;box-shadow:none;font-size:11px;letter-spacing:.16em}
+.identity span:nth-child(2){color:#76694c}
+.sidebar{top:12px;left:50%;right:auto;transform:translateX(-50%);width:min(1120px,calc(100% - 36px));padding:10px 14px;border:1px solid #8d784d;border-radius:2px;outline:0;background:#111816;box-shadow:0 8px 24px #0008;gap:8px}
+.nav-title{font:600 9px Manrope,sans-serif;letter-spacing:.2em;color:#c9ad72;text-align:left;padding:2px 0 7px;border-bottom:1px solid #8d784d66}
+.tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.tab{border:1px solid #45483f;border-radius:2px;background:#171e1b;color:#d4d1c7;padding:8px 10px;font:600 10px Manrope,sans-serif;letter-spacing:.015em;box-shadow:none;white-space:normal}
+.tab:before{content:none}
+.tab:hover,.tab[aria-selected="true"]{border-color:#c9ad72;background:#25291f;color:#f0dfb6;box-shadow:inset 3px 0 #c9ad72;transform:none}
+main{padding:0 0 70px}
+.welcome{text-align:left;max-width:780px;margin:0 auto 24px;padding:0 0 18px;border-bottom:1px solid #8d784d55;color:#c9c8bf;font-size:13px;line-height:1.85}
+.content-layout{margin:0}
+.panel{padding:clamp(28px,4vw,48px);border:1px solid #756644;border-radius:2px;background:#121a17;box-shadow:0 14px 36px #0006;min-height:320px}
+.panel:before{inset:7px;border:1px solid #75664466;border-radius:0}
+.panel:after{content:none}
+.panel.active{animation:appear .18s ease}
+h2{font-size:clamp(24px,3vw,31px);font-weight:600;color:#e0cca0;letter-spacing:.01em;margin:8px 0 25px;padding-bottom:14px;border-bottom:1px solid #8d784d77;text-shadow:none}
+.panel h2:after{display:none}
+.kicker{display:block;width:max-content;max-width:100%;padding:0 0 7px;border:0;border-bottom:1px solid #8d784d;color:#bda779;background:none;font-size:9px;letter-spacing:.2em}
+.kicker:before,.kicker:after{content:none}
+p{color:#d0d1c9;font-size:14px;line-height:1.95;margin:0 0 19px}
+ul{padding-left:0;list-style:none;margin:12px 0 22px}
+li{padding:12px 15px;margin:0 0 7px;border:1px solid #343c35;border-left:2px solid #8d784d;background:#171e1b;line-height:1.85}
+li::marker{content:none}
+li strong{color:#e0cca0}
+.quote{padding:15px 19px;border:1px solid #62563d;border-left:3px solid #c9ad72;border-radius:0;background:#171e1b;color:#d8d1c0;box-shadow:none;font:italic 14px/1.85 Georgia,serif}
+.traits{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.trait{padding:17px;border:1px solid #45483f;border-top:2px solid #8d784d;border-radius:0;background:#171e1b;box-shadow:none}
+.trait:before{content:none}
+.trait b{font:600 10px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#e0cca0}
+.trait span{font-size:12px;color:#c1c4bb;line-height:1.8}
+.hint{padding:12px 0;border-top:1px solid #8d784d55;border-bottom:0;color:#9e9d92;font-size:10px;letter-spacing:.08em;text-transform:none}
+footer{border-top:1px solid #8d784d55;color:#92958c;font-size:9px;letter-spacing:.16em}
+footer:before{content:none}
+@media(max-width:1050px){.sidebar{left:50%;right:auto;transform:translateX(-50%);width:calc(100% - 24px)}.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){header{padding-top:22px}.sidebar{position:relative!important;top:auto;left:auto;right:auto;transform:none;width:100%;margin:12px auto 22px;padding:10px}.nav-title{text-align:center}.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:30px 22px}.traits{grid-template-columns:1fr}.identity{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
 </style></head>
 <body>
 <header><div class="wrap"><aside class="sidebar"><div class="nav-title">SOMMAIRE DU DOSSIER</div><div class="tabs" role="tablist" aria-label="Rubriques de candidature">
@@ -80,7 +135,7 @@ footer:before{content:"✧  ✦  ✧";display:block;color:#e8c77e;font-size:17px
 <button class="tab" role="tab" aria-selected="false" aria-controls="engagement" data-tab="engagement">VII · Engagement</button>
 <button class="tab" role="tab" aria-selected="false" aria-controls="informations" data-tab="informations">VIII · Informations</button>
 <button class="tab" role="tab" aria-selected="false" aria-controls="hrp" data-tab="hrp">IX · Motivations HRP</button>
-</div></aside><div class="eyebrow">Ordre des Pourfendeurs · Dossier de candidature</div><h1>La Voie du Vent</h1><p class="subtitle">Candidature au titre de <strong>Très-Puissant du Souffle du Vent</strong></p><div class="identity"><span>RYUMEI ICHIWARA</span><span>✧</span><span>19 ANS</span></div><div class="gold-motto">Un souffle · Une ambition · Un engagement</div></div></header>
+</div></aside><div class="eyebrow">Ordre des Pourfendeurs · Dossier de candidature</div><h1>La Voie du Vent</h1><p class="subtitle">Candidature au titre de <strong>Très-Puissant du Souffle du Vent</strong></p><div class="identity"><span>RYUMEI ICHIWARA</span><span>✧</span><span>19 ANS</span></div><div class="gold-motto">CANDIDATURE · SOUFFLE DU VENT · ORDRE DES POURFENDEURS</div></div></header>
 <main class="wrap"><p class="welcome">Un dossier de candidature consacré à ma vision, à mon parcours et à mes ambitions pour le Souffle du Vent. Chaque rubrique présente une facette de mon engagement.</p>
 <div class="content-layout"><div class="content-area">
 <section class="panel active" id="motivations" role="tabpanel"><div class="kicker">I · Rôle-play</div><h2>Mes motivations — RP</h2>
