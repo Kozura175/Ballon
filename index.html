@@ -155,9 +155,34 @@ footer:before{content:none}
   header{padding-top:205px!important}
 }
 
+
+/* Portrait de Sanemi : présence visuelle dans la bannière */
+header .wrap{isolation:isolate}
+.hero-sanemi{
+  position:absolute;z-index:0;right:24px;bottom:0;width:190px;height:245px;
+  display:flex;align-items:flex-end;justify-content:center;overflow:hidden;
+  border:1px solid #8d784d;border-bottom:0;
+  background:linear-gradient(180deg,#25352d 0%,#17231f 65%,#111917 100%);
+  box-shadow:0 0 0 5px #c9ad7210,0 12px 28px #0008,inset 0 0 30px #c9ad7218;
+}
+.hero-sanemi:before{
+  content:"";position:absolute;inset:7px;border:1px solid #c9ad7266;z-index:2;pointer-events:none;
+}
+.hero-sanemi:after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(90deg,#11191722,transparent 35%,transparent 70%,#11191755),
+             linear-gradient(0deg,#111917 0%,transparent 28%);
+}
+.hero-sanemi img{width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 14px #0009)}
+.hero-copy{position:relative;z-index:3;max-width:720px;margin:0 auto}
+@media(max-width:760px){
+  .hero-sanemi{position:relative;right:auto;bottom:auto;width:138px;height:170px;margin:0 auto 18px;border-bottom:1px solid #8d784d}
+  .hero-copy{max-width:100%}
+}
+
 </style></head>
 <body>
-<header><div class="wrap"><aside class="sidebar"><div class="nav-title">SOMMAIRE DU DOSSIER</div><div class="tabs" role="tablist" aria-label="Rubriques de candidature">
+<header><div class="wrap"><div class="hero-sanemi" aria-label="Sanemi Shinazugawa"><img src="Sanemi_Shinazugawa.webp" alt="Sanemi Shinazugawa, figure associée au Souffle du Vent"></div><div class="hero-copy"><aside class="sidebar"><div class="nav-title">SOMMAIRE DU DOSSIER</div><div class="tabs" role="tablist" aria-label="Rubriques de candidature">
 <button class="tab" role="tab" aria-selected="true" aria-controls="motivations" data-tab="motivations">I · Motivations RP</button>
 <button class="tab" role="tab" aria-selected="false" aria-controls="histoire" data-tab="histoire">II · Histoire</button>
 <button class="tab" role="tab" aria-selected="false" aria-controls="forces" data-tab="forces">III · Points forts</button>
@@ -167,7 +192,7 @@ footer:before{content:none}
 <button class="tab" role="tab" aria-selected="false" aria-controls="engagement" data-tab="engagement">VII · Engagement</button>
 <button class="tab" role="tab" aria-selected="false" aria-controls="informations" data-tab="informations">VIII · Informations</button>
 <button class="tab" role="tab" aria-selected="false" aria-controls="hrp" data-tab="hrp">IX · Motivations HRP</button>
-</div></aside><div class="eyebrow">Ordre des Pourfendeurs · Dossier de candidature</div><h1>La Voie du Vent</h1><p class="subtitle">Candidature au titre de <strong>Très-Puissant du Souffle du Vent</strong></p><div class="identity"><span>RYUMEI Kurogane</span><span>✧</span><span>19 ANS</span></div><div class="gold-motto">CANDIDATURE · SOUFFLE DU VENT · ORDRE DES POURFENDEURS</div></div></header>
+</div></aside><div class="eyebrow">Ordre des Pourfendeurs · Dossier de candidature</div><h1>La Voie du Vent</h1><p class="subtitle">Candidature au titre de <strong>Très-Puissant du Souffle du Vent</strong></p><div class="identity"><span>RYUMEI Kurogane</span><span>✧</span><span>19 ANS</span></div><div class="gold-motto">CANDIDATURE · SOUFFLE DU VENT · ORDRE DES POURFENDEURS</div></div></div></header>
 <main class="wrap"><p class="welcome">Ce dossier présente les raisons de ma candidature, ma compréhension du contexte actuel et les engagements que je souhaite prendre pour le Souffle du Vent. Il expose une vision de la discipline fondée sur la transmission, la cohésion et un investissement concret dans la vie de l’Ordre.</p>
 <div class="content-layout"><div class="content-area">
 <section class="panel active" id="motivations" role="tabpanel"><div class="kicker">I · Rôle-play</div><h2>Pourquoi le Souffle du Vent ?</h2>
