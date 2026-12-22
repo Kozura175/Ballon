@@ -173,10 +173,27 @@ header .wrap{isolation:isolate}
   background:linear-gradient(90deg,#11191722,transparent 35%,transparent 70%,#11191755),
              linear-gradient(0deg,#111917 0%,transparent 28%);
 }
-.hero-sanemi img{width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 14px #0009)}
+/* Le portrait remplit toute sa fenêtre, sans bandes vides */
+.hero-sanemi{
+  width:220px;height:270px;
+  border:1px solid #c9ad72;
+  background:linear-gradient(145deg,#34463a 0%,#1b2922 55%,#101714 100%);
+  box-shadow:0 0 0 4px #c9ad7218,0 18px 38px #000a,inset 0 0 28px #d9c18a18;
+}
+.hero-sanemi:before{inset:6px;border:1px solid #e5d3a677}
+.hero-sanemi:after{
+  background:linear-gradient(180deg,#0b151222 0%,transparent 30%,transparent 72%,#10171488 100%),
+             linear-gradient(90deg,#10171422,transparent 18%,transparent 82%,#10171433);
+}
+.hero-sanemi img{
+  display:block;width:100%;height:100%;
+  object-fit:cover;object-position:center 18%;
+  filter:contrast(1.08) saturate(1.08) brightness(1.04);
+  transform:scale(1.015);
+}
 .hero-copy{position:relative;z-index:3;max-width:720px;margin:0 auto}
 @media(max-width:760px){
-  .hero-sanemi{position:relative;right:auto;bottom:auto;width:138px;height:170px;margin:0 auto 18px;border-bottom:1px solid #8d784d}
+  .hero-sanemi{position:relative;right:auto;bottom:auto;width:158px;height:190px;margin:0 auto 18px;border:1px solid #c9ad72}
   .hero-copy{max-width:100%}
 }
 
