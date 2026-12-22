@@ -39,6 +39,35 @@ h2{font-size:clamp(25px,3.4vw,34px);color:var(--gold);margin:12px 0 27px;padding
 .traits{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.trait{padding:17px;border:1px solid #d6b66b66;border-radius:12px;background:linear-gradient(145deg,#e8c77e12,#07101366);box-shadow:inset 0 0 22px #e8c77e08}.trait b{display:block;color:var(--gold);font:600 11px Cinzel,serif;margin-bottom:5px}.trait span{font-size:12px;color:#c7d4cc}
 .hint{text-align:center;color:#8fa49a;font-size:11px;margin:18px 0 0}footer{text-align:center;padding:25px 0 40px;color:#8fa49a;font-size:10px;letter-spacing:.13em}
 @media(max-width:760px){.sidebar{position:relative;top:auto;left:auto;right:auto;width:100%;max-width:100%;align-items:flex-start;flex-direction:column;gap:10px;margin:14px auto 0}.tabs{justify-content:flex-start}.tab{font-size:9px;padding:9px 10px}.traits{grid-template-columns:1fr}header{padding-top:24px}}
+/* Finition prestige : encadrements, filets et détails dorés */
+:root{--gold:#e8c77e;--gold-bright:#fff0c2;--gold-line:#d8b568}
+body{background:radial-gradient(ellipse at 50% 4%,rgba(95,130,103,.28),transparent 42%),radial-gradient(ellipse at 50% 100%,#b58a3b0d,transparent 42%),linear-gradient(160deg,#101d20,#091217 70%,#14221f)}
+header .wrap{border:1px solid var(--gold-line);outline:1px solid #d6b66b35;outline-offset:6px;position:relative}
+header .wrap:before,header .wrap:after{font-size:30px;color:var(--gold-bright);text-shadow:0 0 18px #f2d58caa}
+header .eyebrow{display:inline-block;padding:7px 16px;border-top:1px solid #d6b66b66;border-bottom:1px solid #d6b66b66}
+.gold-motto{padding-top:15px;position:relative}
+.gold-motto:before{content:"";position:absolute;top:0;left:35%;right:35%;height:1px;background:linear-gradient(90deg,transparent,#f2d58c,transparent)}
+.sidebar{border:1px solid var(--gold-line);outline:1px solid #d6b66b33;outline-offset:3px;background:linear-gradient(145deg,#222c27f7,#0b1518f7);box-shadow:0 14px 36px #0009,inset 0 0 24px #e8c77e12}
+.nav-title{padding:7px 10px;border-right:1px solid #d6b66b66}
+.tab{border:1px solid #c9a95f88;background:linear-gradient(145deg,#293832e8,#101b20f5);border-radius:3px}
+.tab[aria-selected="true"]{border-color:#ffe9ad;background:linear-gradient(145deg,#51452c,#1b2926);box-shadow:inset 0 0 0 1px #f2d58c55,0 0 18px #e5c78b30}
+.panel{border:1px solid #e8c77e;background:linear-gradient(145deg,#252f29f7,#10191dfb);border-radius:5px;box-shadow:0 22px 65px #0009,inset 0 0 0 5px #d6b66b0d,inset 0 0 0 6px #d6b66b16,inset 0 0 48px #d6b66b0b}
+.panel:before{inset:10px;border:1px solid #d6b66b66;border-radius:2px}
+.panel:after{content:"✦";top:21px;right:26px;color:#f2d58c;font-size:16px}
+.panel h2{position:relative;border-bottom:0;padding-bottom:19px}
+.panel h2:after{content:"";position:absolute;bottom:0;left:0;width:min(270px,75%);height:1px;background:linear-gradient(90deg,#ffe9ad,#c49a50,transparent)}
+.kicker{display:inline-flex;align-items:center;gap:10px;padding:5px 11px;border:1px solid #d6b66b66;color:#f2d58c;background:#d6b66b0b;letter-spacing:.2em}
+.kicker:before,.kicker:after{content:"✧";font-size:10px;color:#ffe9ad}
+li{border-bottom:1px solid #d6b66b38;padding:12px 14px;margin:5px 0;background:linear-gradient(90deg,#d6b66b0c,transparent 80%);list-style-position:inside}
+li::marker{color:#e8c77e}
+.quote{border:1px solid #d6b66b66;border-left:3px solid #f2d58c;background:linear-gradient(110deg,#d6b66b17,#d6b66b06);box-shadow:inset 0 0 20px #d6b66b08}
+.trait{border:1px solid #d6b66b88;border-radius:4px;position:relative}
+.trait:before{content:"✧";position:absolute;right:12px;top:8px;color:#e8c77e88}
+.hint{padding:13px;border-top:1px solid #d6b66b55;border-bottom:1px solid #d6b66b55;letter-spacing:.12em;text-transform:uppercase}
+footer{border-top:1px solid #d6b66b66;position:relative}
+footer:before{content:"✧  ✦  ✧";display:block;color:#e8c77e;font-size:17px;letter-spacing:.5em;margin-bottom:12px}
+@media(max-width:760px){.sidebar{outline:0}.nav-title{border-right:0;border-bottom:1px solid #d6b66b66;width:100%}.panel{padding:34px 25px}.panel:before{inset:6px}}
+
 </style></head>
 <body>
 <header><div class="wrap"><aside class="sidebar"><div class="nav-title">SOMMAIRE DU DOSSIER</div><div class="tabs" role="tablist" aria-label="Rubriques de candidature">
