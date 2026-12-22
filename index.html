@@ -123,6 +123,38 @@ footer:before{content:none}
 @media(max-width:760px){header{padding-top:22px}.sidebar{position:relative!important;top:auto;left:auto;right:auto;transform:none;width:100%;margin:12px auto 22px;padding:10px}.nav-title{text-align:center}.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:30px 22px}.traits{grid-template-columns:1fr}.identity{font-size:10px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 
+
+/* Sommaire fixe : reste visible pendant toute la lecture du dossier */
+.sidebar{
+  position:fixed!important;
+  top:10px!important;
+  left:50%!important;
+  right:auto!important;
+  transform:translateX(-50%)!important;
+  width:min(1120px,calc(100% - 24px))!important;
+  max-width:none!important;
+  z-index:99999!important;
+}
+@media(max-width:760px){
+  .sidebar{
+    position:fixed!important;
+    top:8px!important;
+    left:8px!important;
+    right:8px!important;
+    transform:none!important;
+    width:auto!important;
+    max-width:none!important;
+    margin:0!important;
+    padding:9px!important;
+    gap:7px!important;
+    background:#111816f7!important;
+  }
+  .nav-title{padding:4px 0 7px!important}
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .tab{padding:7px 5px!important;font-size:9px!important}
+  header{padding-top:205px!important}
+}
+
 </style></head>
 <body>
 <header><div class="wrap"><aside class="sidebar"><div class="nav-title">SOMMAIRE DU DOSSIER</div><div class="tabs" role="tablist" aria-label="Rubriques de candidature">
