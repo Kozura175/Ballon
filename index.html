@@ -180,6 +180,36 @@ header .wrap{isolation:isolate}
   .hero-copy{max-width:100%}
 }
 
+
+/* FIX FINAL — sommaire toujours ancré en haut de la fenêtre */
+.sidebar{
+  position:fixed!important;
+  top:8px!important;
+  left:50%!important;
+  right:auto!important;
+  bottom:auto!important;
+  transform:translateX(-50%)!important;
+  width:min(1120px,calc(100vw - 24px))!important;
+  max-width:none!important;
+  margin:0!important;
+  z-index:2147483000!important;
+}
+@media(max-width:760px){
+  .sidebar{
+    position:fixed!important;
+    top:6px!important;
+    left:6px!important;
+    right:6px!important;
+    bottom:auto!important;
+    transform:none!important;
+    width:auto!important;
+    max-width:none!important;
+    margin:0!important;
+    z-index:2147483000!important;
+  }
+  header{padding-top:205px!important}
+}
+
 </style></head>
 <body>
 <header><div class="wrap"><div class="hero-sanemi" aria-label="Sanemi Shinazugawa"><img src="Sanemi_Shinazugawa.webp" alt="Sanemi Shinazugawa, figure associée au Souffle du Vent"></div><div class="hero-copy"><aside class="sidebar"><div class="nav-title">SOMMAIRE DU DOSSIER</div><div class="tabs" role="tablist" aria-label="Rubriques de candidature">
