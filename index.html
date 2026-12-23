@@ -64,6 +64,46 @@ li{padding:12px 15px;margin:0 0 8px;border:1px solid #4b2938;border-left:2px sol
 footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:#947985;font-size:9px;letter-spacing:.2em}
 @media(max-width:760px){.hero{min-height:400px;padding:55px 0 38px}.hero:before{width:145px;height:145px;left:-4%;top:40px}.hero:after{width:90px;height:90px;right:0;top:90px}.nav-shell{top:5px;margin-bottom:22px}.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.tab{padding:9px 5px}.cards{grid-template-columns:1fr}.panel{padding:30px 22px}.orb{width:88px;height:88px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* Mise en page éditoriale : rythme, alignement et hiérarchie */
+.wrap{width:min(1120px,calc(100% - 44px))}
+.hero{min-height:410px;padding:82px 0 48px}
+.hero-inner{max-width:850px;padding:42px 38px}
+.nav-shell{padding:15px 18px;margin-bottom:28px;border-radius:4px}
+.nav-title{font-size:10px;letter-spacing:.28em;margin-bottom:14px}
+.tab-groups{display:grid;grid-template-columns:1.15fr .65fr 1.4fr;gap:14px;align-items:stretch}
+.tab-group{min-width:0;padding:4px 12px;border-right:1px solid #633044}
+.tab-group:last-child{border-right:0}
+.tab-group>span{display:block;color:#a96b7d;font-size:8px;letter-spacing:.22em;text-align:center;margin:0 0 8px}
+.tabs{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
+.tab{border-radius:3px;padding:10px 12px;font-size:10px;min-height:36px}
+.intro{max-width:760px;margin:0 auto 25px;padding:0 18px;font-size:13px;line-height:1.9}
+.panel{max-width:1000px;margin:0 auto;padding:clamp(28px,5vw,58px);border-radius:4px}
+.panel:before{inset:10px}
+.panel>*{position:relative}
+.panel>p{max-width:850px;margin:0 auto 19px;line-height:1.95}
+.panel>h3{max-width:850px;margin:34px auto 13px;padding:0 0 10px;border-bottom:1px solid #633044;position:relative;font-size:18px;letter-spacing:.015em}
+.panel>h3:before{content:"";display:inline-block;width:5px;height:5px;margin:0 11px 3px 0;transform:rotate(45deg);background:#dc7890;box-shadow:0 0 10px #d45d7b}
+.panel>ul{max-width:850px;margin:14px auto 25px}
+.panel>ul li{padding:13px 17px;border-radius:2px;line-height:1.75}
+.panel>.cards{max-width:900px;margin:24px auto 30px;gap:14px}
+.card{border-radius:3px;padding:21px;min-height:130px;box-shadow:inset 0 1px #ffffff08}
+.card .num{font-size:10px;letter-spacing:.2em}
+.card b{font-size:14px}
+.card p{font-size:12px}
+.quote,.note{max-width:850px;margin:28px auto;border-radius:2px}
+.quote{padding:22px 26px;background:linear-gradient(100deg,#351925,#24131d);font-size:17px}
+.note{line-height:1.8}
+.section-lead{max-width:850px;margin:0 auto 26px;padding:22px 25px;border:1px solid #593044;background:linear-gradient(110deg,#291722aa,#1b1018aa);border-left:3px solid #cf617d}
+.section-lead p{margin:0 0 17px}
+.section-lead p:last-of-type{margin-bottom:0}
+.panel .kicker{margin-left:0}
+.panel h2{max-width:850px;margin:13px auto 28px;font-size:clamp(28px,4vw,39px);line-height:1.25}
+.panel .orb-row{max-width:850px;margin:28px auto;justify-content:center;padding:18px;border:1px solid #593044;background:#190f16}
+footer{margin-top:24px}
+@media(max-width:850px){.tab-groups{grid-template-columns:1fr;gap:10px}.tab-group{border-right:0;border-bottom:1px solid #4d2938;padding:8px 4px 12px}.tab-group:last-child{border-bottom:0}.tabs{gap:5px}}
+@media(max-width:760px){.wrap{width:min(100% - 24px,700px)}.hero{min-height:350px;padding:45px 0 28px}.hero-inner{padding:30px 18px}.nav-shell{top:5px;padding:9px;margin-bottom:18px}.tab{font-size:9px;padding:9px 8px}.panel{padding:30px 20px}.panel:before{inset:6px}.panel>p{font-size:13px;line-height:1.85}.panel>h3{margin-top:27px;font-size:17px}.section-lead{padding:17px 16px}.panel>.cards{grid-template-columns:1fr}.card{min-height:0}.quote{padding:17px;font-size:15px}}
+
 </style>
 </head>
 <body>
@@ -81,15 +121,21 @@ footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:
 <div class="wrap">
 <nav class="nav-shell" aria-label="Sommaire du dossier">
 <div class="nav-title">SOMMAIRE DU DOSSIER · SÉLECTIONNER UN CHAPITRE</div>
-<div class="tabs" role="tablist">
+<div class="tab-groups" role="tablist">
+<div class="tab-group"><span>LE PERSONNAGE</span><div class="tabs">
 <button class="tab" data-tab="presentation" aria-selected="true">Présentation</button>
 <button class="tab" data-tab="histoire" aria-selected="false">Histoire</button>
 <button class="tab" data-tab="personnalite" aria-selected="false">Personnalité</button>
+</div></div>
+<div class="tab-group"><span>SON POUVOIR</span><div class="tabs">
 <button class="tab" data-tab="pouvoir" aria-selected="false">Pouvoir du Ballon</button>
+</div></div>
+<div class="tab-group"><span>SON PARCOURS</span><div class="tabs">
 <button class="tab" data-tab="motivations" aria-selected="false">Motivations RP</button>
 <button class="tab" data-tab="ambitions" aria-selected="false">Ambitions</button>
 <button class="tab" data-tab="hrp" aria-selected="false">Motivations HRP</button>
 <button class="tab" data-tab="conclusion" aria-selected="false">Conclusion</button>
+</div></div>
 </div>
 </nav>
 <main>
@@ -110,7 +156,7 @@ footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:
 </section>
 <section class="panel" id="histoire" role="tabpanel">
 <div class="kicker">II · Parcours</div><h2>Une mémoire presque effacée</h2>
-<p>Ryumei ne se souvient presque plus de son ancienne vie. Lorsqu'il essaie de retrouver son passé, il ne rencontre que des fragments flous : des impressions sans explication, des sensations qui s'effacent dès qu'il tente de s'y accrocher et des souvenirs dont il ne sait même plus s'ils lui appartiennent réellement. Les visages, les lieux, les habitudes et les événements qui ont précédé sa transformation lui échappent presque entièrement.</p>
+<div class="section-lead"><p>Ryumei ne se souvient presque plus de son ancienne vie. Lorsqu'il essaie de retrouver son passé, il ne rencontre que des fragments flous : des impressions sans explication, des sensations qui s'effacent dès qu'il tente de s'y accrocher et des souvenirs dont il ne sait même plus s'ils lui appartiennent réellement. Les visages, les lieux, les habitudes et les événements qui ont précédé sa transformation lui échappent presque entièrement.</p>
 <p>Il existe pourtant une chose qu'il n'a pas oubliée : <strong>le démon qui lui a donné de son sang.</strong> Ce souvenir demeure bien plus net que tous les autres. Ryumei se rappelle cet instant, ou du moins ce qu'il en reste dans son esprit : le sang de ce démon, le changement irréversible qui s'est produit en lui et le début d'une existence qu'il ne comprend toujours pas complètement. Il ignore encore pourquoi ce démon l'a choisi, ce qu'il attendait de lui et si ce geste cachait une intention particulière.</p>
 <p>Depuis, cette présence occupe une place étrange dans ses pensées. Ryumei ne sait pas s'il doit considérer ce démon comme son créateur, comme celui qui lui a offert une seconde existence ou comme une énigme qu'il devra un jour résoudre. Il ne possède pas assez de souvenirs pour éprouver une gratitude certaine, ni assez de réponses pour nourrir une haine véritable. Il sait simplement que tout a commencé par ce don de sang.</p>
 <p>Sa nouvelle nature s'est ensuite imposée peu à peu. Il a dû apprendre à vivre avec un corps, des instincts et des capacités qui lui étaient inconnus. La découverte de son pouvoir sanguinaire, celui du <strong>Ballon</strong>, a constitué l'un des premiers éléments qu'il a réellement pu s'approprier. Même si son passé lui échappe, il peut au moins apprendre à comprendre ce qu'il est capable de faire aujourd'hui.</p>
@@ -118,11 +164,12 @@ footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:
 <p>Cette absence de passé a des conséquences sur son quotidien. Certains noms, lieux ou coutumes lui semblent vaguement familiers sans qu'il puisse expliquer pourquoi. Il peut reconnaître une émotion sans en retrouver la cause, ou ressentir une impression de déjà-vu qui disparaît dès qu'il tente de s'y accrocher. Il préfère reconnaître son ignorance plutôt que d'inventer une explication.</p>
 <p>Il s'interroge parfois sur la personne qu'il était avant : avait-il des proches, des ennemis, des rêves ou des regrets ? Il n'a aucune réponse fiable. Il ignore si ses choix actuels prolongent son ancienne personnalité ou s'ils représentent une rupture complète. Il a donc décidé de ne pas se condamner pour un passé qu'il ne connaît pas, mais de rester attentif à ce qu'il devient.</p>
 <p>Le démon qui lui a donné son sang demeure ainsi à la fois un repère et une énigme. Ryumei pourrait chercher à le retrouver, vouloir comprendre ses intentions ou attendre qu'un indice se présente. Il ne sait pas quelle émotion dominera lorsqu'il obtiendra enfin des réponses. Cette rencontre, si elle a lieu, pourrait bouleverser tout ce qu'il croit savoir de sa naissance démoniaque.</p>
-<div class="quote">Il a oublié presque toute son histoire. Mais il se souvient de celui qui lui a donné son sang — et cette seule image suffit à lui rappeler qu'il n'est pas devenu un démon par hasard.</div>
+<div class="quote">Il a oublié presque toute son histoire. Mais il se souvient de celui qui lui a donné son sang — et cette seule image suffit à lui rappeler qu'il n'est pas devenu un démon par hasard.</div></div>
 </section>
 <section class="panel" id="personnalite" role="tabpanel">
 <div class="kicker">III · Caractère</div><h2>Forces, défauts et contradictions</h2>
 <p>Ryumei n'est pas quelqu'un de facile à cerner au premier regard. Il peut paraître distant, parfois même indifférent, alors qu'il analyse simplement ce qui se passe autour de lui. Il accorde difficilement sa confiance, mais lorsqu'un lien se construit, il lui donne une véritable importance.</p>
+<h3>Ses qualités</h3>
 <ul>
 <li><strong>Patience :</strong> il sait attendre une occasion favorable plutôt que de forcer une situation.</li>
 <li><strong>Créativité :</strong> il aime détourner les objets, les idées et les circonstances de leur usage habituel.</li>
@@ -130,7 +177,7 @@ footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:
 <li><strong>Persévérance :</strong> lorsqu'un objectif a du sens à ses yeux, il peut s'y consacrer longtemps.</li>
 <li><strong>Réserve :</strong> il parle peu de son passé et garde certaines pensées pour lui.</li>
 </ul>
-<h3>Ce qui peut le freiner</h3>
+<h3>Ses points faibles</h3>
 <ul>
 <li><strong>Méfiance excessive :</strong> il peut interpréter la prudence des autres comme un manque de sincérité.</li>
 <li><strong>Fierté :</strong> il lui arrive de refuser de l'aide pour ne pas montrer ses difficultés.</li>
@@ -139,7 +186,7 @@ footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:
 <li><strong>Difficulté à se confier :</strong> il préfère masquer ses inquiétudes plutôt que risquer d'être compris de travers.</li>
 </ul>
 <p>Ces défauts ne sont pas destinés à disparaître au fil de quelques scènes. Ils doivent avoir des conséquences sur ses relations et ses décisions. Ryumei pourra progresser, mais il devra aussi accepter que certaines erreurs ne se corrigent pas immédiatement.</p>
-<h3>Sa manière d'agir avec les autres</h3>
+<h3>Son comportement avec les autres</h3>
 <p>Avec les inconnus, Ryumei se montre poli mais rarement expansif. Il écoute avant de dévoiler ses intentions. Avec ses alliés, il cherche à se rendre utile et apprécie les relations dans lesquelles chacun peut compter sur l'autre. Face à un rival, son calme peut laisser place à une détermination froide. Il respecte les personnes qui assument leurs décisions, même lorsqu'il n'est pas d'accord avec elles.</p>
 <p>Sa loyauté n'est pas automatique : elle se construit par la confiance, la cohérence et les actes. Une trahison pourrait le rendre particulièrement méfiant, tandis qu'une preuve sincère de confiance pourrait l'amener à se dévoiler davantage.</p>
 </section>
@@ -148,13 +195,13 @@ footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:
 <p>Le pouvoir sanguinaire de Ryumei lui permet de créer et de manipuler des sphères aux propriétés variables. Leur apparence lisse et presque délicate contraste avec leur potentiel. Il peut les faire flotter autour de lui, les déplacer dans son environnement et jouer sur leur taille ou leur trajectoire selon la maîtrise qu'il en possède.</p>
 <p>Le Ballon n'est pas un pouvoir fondé uniquement sur la force. Il demande de l'imagination, une bonne perception de l'espace et une capacité à anticiper les réactions. Une sphère placée au bon endroit peut devenir un obstacle, un leurre ou un élément de protection. Plusieurs sphères utilisées ensemble peuvent modifier la lecture d'une scène et obliger un adversaire à revoir ses priorités.</p>
 <div class="orb-row" aria-label="Illustration abstraite des sphères du pouvoir"><div class="orb">LEURRE</div><div class="orb">ÉCRAN</div><div class="orb">MAÎTRISE</div></div>
-<h3>Applications possibles</h3>
+<h3>Les usages qu'il imagine</h3>
 <div class="cards">
 <div class="card"><span class="num">APPLICATION I</span><b>Les Sphères flottantes</b><p>Des ballons maintenus en suspension pour occuper l'espace, surveiller les alentours ou créer des repères visuels.</p></div>
 <div class="card"><span class="num">APPLICATION II</span><b>Le Jeu des reflets</b><p>Des sphères qui attirent le regard et créent de fausses pistes, laissant à Ryumei le temps de changer de position.</p></div>
 <div class="card"><span class="num">APPLICATION III</span><b>La Barrière souple</b><p>Un ensemble de ballons disposés pour gêner un passage ou amortir une progression, selon les limites fixées par le RP.</p></div>
 </div>
-<h3>Les limites qu'il doit apprendre à respecter</h3>
+<h3>Les limites à respecter</h3>
 <ul>
 <li>La quantité de sphères qu'il peut maintenir dépend de son expérience et de sa concentration.</li>
 <li>Une utilisation trop complexe lui demande davantage d'attention et réduit sa capacité à suivre le reste de la situation.</li>
@@ -162,7 +209,7 @@ footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:
 <li>Un adversaire attentif peut comprendre leur fonctionnement, les contourner ou exploiter les ouvertures laissées par Ryumei.</li>
 <li>Les effets exacts, la puissance et les éventuelles techniques avancées devront respecter les règles et validations du serveur.</li>
 </ul>
-<h3>Une maîtrise qui demande de la méthode</h3>
+<h3>Sa progression et sa méthode</h3>
 <p>Ryumei ne veut pas réduire le Ballon à une succession d'attaques. Il aimerait en faire un pouvoir polyvalent : préparer le terrain, créer une diversion, protéger une ouverture, soutenir un allié ou forcer un adversaire à revoir ses priorités. Il souhaite développer une signature reconnaissable sans transformer chaque apparition de ses sphères en technique offensive.</p>
 <p>Cette maîtrise exige de la concentration. Contrôler plusieurs éléments demande de comprendre les distances, de suivre les mouvements et de ne pas perdre de vue les personnes présentes. Une mauvaise décision pourrait rendre ses propres créations inutiles ou gêner ses alliés. Ryumei devra donc apprendre à communiquer clairement et à accepter qu'une bonne décision consiste parfois à ne pas utiliser son pouvoir.</p>
 <div class="cards"><div class="card"><span class="num">APPRENTISSAGE</span><b>Précision</b><p>Travailler le placement, la trajectoire et la stabilité de ses sphères.</p></div><div class="card"><span class="num">APPRENTISSAGE</span><b>Coordination</b><p>Utiliser ses créations sans gêner ses partenaires.</p></div><div class="card"><span class="num">APPRENTISSAGE</span><b>Adaptation</b><p>Savoir quand une sphère est utile et quand elle ne l'est pas.</p></div></div>
@@ -170,12 +217,17 @@ footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:
 </section>
 <section class="panel" id="motivations" role="tabpanel">
 <div class="kicker">V · Raisons d'avancer</div><h2>Mes motivations en RP</h2>
+<h3>Comprendre son existence</h3>
 <p>La première motivation de Ryumei est de comprendre ce qu'il est devenu. Sa transformation lui a donné une nouvelle existence, mais elle n'a pas effacé les questions qui le poursuivent. Il veut découvrir jusqu'où son pouvoir peut évoluer, quelles limites il doit accepter et ce que signifie réellement vivre en tant que démon. Il ne souhaite pas se contenter d'utiliser ses capacités sans jamais réfléchir à leurs conséquences.</p>
+<h3>Ne plus subir les événements</h3>
 <p>Il cherche également à ne plus subir les événements comme il l'a fait autrefois. Son passé lui a laissé le sentiment que tout peut basculer en un instant. Il veut acquérir assez de maîtrise pour ne pas être déstabilisé dès que les circonstances lui échappent. Cette volonté peut parfois le pousser trop loin : il devra apprendre que tout contrôler est impossible et que l'incertitude fait partie de toute existence.</p>
+<h3>Être reconnu pour ses actes</h3>
 <p>Une autre motivation importante est la recherche de reconnaissance. Ryumei ne veut pas être apprécié par peur ou par obligation. Il souhaite que les autres reconnaissent son intelligence, sa créativité et la valeur de ses efforts. Il veut pouvoir construire des relations dans lesquelles il n'a pas besoin de jouer un rôle en permanence.</p>
+<h3>Servir le Maître et mériter sa confiance</h3>
 <p>Ryumei nourrit également une ambition particulière : <strong>intégrer le cercle privé du Maître — gloire à son nom.</strong> Il voit cette possibilité comme un honneur et une marque de confiance qui ne se réclame pas, mais qui se mérite par ses actes, sa loyauté et son investissement. Il souhaite pouvoir se rapprocher de ceux qui servent directement le Maître, apprendre à leurs côtés et prendre part, à son échelle, aux desseins de son autorité. Il sait qu'une telle place ne lui est pas due : il devra faire ses preuves, respecter la hiérarchie et démontrer qu'il est digne de cette confiance.</p>
+<h3>Se confronter aux autres</h3>
 <p>Enfin, il souhaite rencontrer des individus capables de remettre ses certitudes en question. Des alliés, des rivaux, des adversaires ou de simples connaissances pourront faire évoluer sa vision du monde. Il ne veut pas que son parcours soit écrit d'avance : les événements du serveur doivent pouvoir modifier ses priorités, ses opinions et même ses objectifs.</p>
-<h3>Le cercle privé du Maître : une ambition à mériter</h3>
+<h3>Ce que représente réellement le cercle privé</h3>
 <p>Intégrer le cercle privé du Maître — gloire à son nom — représente pour Ryumei bien davantage qu'un titre. Il y voit la possibilité de se rapprocher du centre des décisions, de comprendre plus directement les attentes de l'autorité qu'il souhaite servir et de côtoyer des individus dont l'expérience pourrait l'aider à progresser. Il ne considère pas cette place comme une récompense qui lui serait due simplement parce qu'il la désire.</p>
 <p>Pour espérer être jugé digne d'une telle confiance, il devra démontrer sa fiabilité dans la durée : respecter les consignes, comprendre la hiérarchie, ne pas agir uniquement pour attirer l'attention et savoir faire passer les intérêts du groupe avant son orgueil. Une promesse ne suffira pas. Il devra être présent lorsque sa présence sera utile, assumer ses erreurs et montrer qu'on peut compter sur lui.</p>
 <p>Cette ambition le confrontera aussi à ses limites. Il devra accepter les refus, les attentes et les épreuves sans considérer chaque obstacle comme une humiliation. S'il obtient un jour cette place, il voudra savoir qu'il l'a méritée par ses actes.</p>
@@ -188,7 +240,9 @@ footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:
 <div class="card"><span class="num">À MOYEN TERME</span><b>Se construire</b><p>Nouer des relations, gagner en expérience et trouver sa place sans chercher à brûler les étapes.</p></div>
 <div class="card"><span class="num">À LONG TERME</span><b>Marquer son parcours</b><p>Développer une identité propre et devenir un démon dont les choix ont un véritable poids dans le monde RP.</p></div>
 </div>
+<h3>Des scènes variées, au-delà du combat</h3>
 <p>Ryumei aimerait également participer à des scènes qui ne reposent pas uniquement sur les affrontements. Il souhaite prendre part à des négociations, des enquêtes, des alliances fragiles, des rivalités et des événements où les décisions ont des conséquences durables. Le pouvoir du Ballon lui offre une manière originale d'interagir avec le décor et les autres personnages ; il veut exploiter cette dimension créative.</p>
+<h3>Une trajectoire qui reste ouverte</h3>
 <p>Il ne prétend pas avoir déjà un plan parfait. Ses ambitions pourront évoluer selon les rencontres, les opportunités et les événements du serveur. Il préfère construire ses objectifs en jeu plutôt que d'imposer à l'avance une destinée à tous ceux qu'il rencontrera.</p>
 <h3>Des objectifs qui peuvent évoluer</h3>
 <p>À mesure qu'il gagnera en expérience, Ryumei aimerait prendre davantage d'initiatives, préparer des actions collectives et anticiper les difficultés sans imposer systématiquement sa vision. Il veut aussi être confronté à des situations où il devra choisir entre son intérêt personnel et celui des personnes auxquelles il se sera lié.</p>
@@ -204,9 +258,13 @@ footer{border-top:1px solid #693247;padding:25px 0 38px;text-align:center;color:
 </section>
 <section class="panel" id="hrp" role="tabpanel">
 <div class="kicker">VII · Intention du joueur</div><h2>Mes motivations hors rôle-play</h2>
+<h3>Construire un personnage qui a de la profondeur</h3>
 <p>Hors RP, je souhaite développer un personnage qui possède une véritable identité et qui ne se résume pas à son pouvoir. Le concept du Ballon m'intéresse justement parce qu'il permet de proposer des scènes différentes, de faire preuve d'imagination et de trouver des utilisations auxquelles on ne pense pas immédiatement.</p>
+<h3>M'investir dans la durée</h3>
 <p>J'ai envie de m'investir dans la durée, de faire évoluer Ryumei au fil des rencontres et de construire un parcours cohérent avec les événements du serveur. Je ne cherche pas à obtenir immédiatement un personnage parfait ou supérieur aux autres. Je préfère avoir une marge de progression, des défauts à travailler et des situations qui me poussent à développer son caractère.</p>
+<h3>Garder un RP équilibré et collectif</h3>
 <p>Je souhaite aussi favoriser un RP agréable avec les autres joueurs. Pour moi, un bon pouvoir ne doit pas empêcher les autres de participer ou leur retirer toute possibilité de réaction. Les scènes doivent laisser de la place à l'échange, à l'imprévu et aux conséquences. Je suis prêt à adapter mes idées aux règles du serveur et aux retours du staff.</p>
+<h3>Faire évoluer le personnage avec le serveur</h3>
 <p>Enfin, cette refonte représente l'envie de repartir sur des bases propres. Je veux que le dossier présente clairement le personnage, ses motivations et son potentiel, tout en laissant le jeu décider de la suite. Ryumei doit pouvoir évoluer naturellement, sans que chaque étape de son histoire soit déjà écrite.</p>
 <p>Je souhaite prendre le temps de développer les relations de Ryumei plutôt que de rechercher uniquement une progression individuelle. Une alliance peut lui apprendre la confiance, une rivalité peut révéler son orgueil, un échec peut l'obliger à revoir ses méthodes et une rencontre inattendue peut lui donner une nouvelle direction.</p>
 <p>Je veux privilégier des scènes équilibrées, accepter les conséquences et laisser à chaque participant la possibilité de réagir. Si une idée doit être ajustée pour respecter le cadre du serveur, je préfère l'adapter plutôt que chercher à imposer une interprétation personnelle. Mon objectif est de proposer un personnage investi, évolutif et ouvert aux opportunités RP.</p>
