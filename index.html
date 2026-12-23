@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#100a0e;--panel:#1b1018;--panel2:#24131d;--red:#c94c68;--red2:#f18ba0;--pale:#f4dce1;--muted:#bca9b0;--line:#633044;--gold:#d8b48a}
+:root{color-scheme:dark;--bg:#100a0e;--panel:#1b1018;--panel2:#24131d;--red:#b88a3d;--red2:#f0d18a;--pale:#f1e7d2;--muted:#bcae96;--line:#6b542d;--gold:#e3c477}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:125px}
 body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#63243b66,transparent 48%),radial-gradient(ellipse at 90% 60%,#421a2a44,transparent 35%),linear-gradient(145deg,#100a0e,#160d14 55%,#0d090d);color:var(--pale);font:15px/1.85 Manrope,Arial,sans-serif;overflow-x:hidden}
@@ -104,6 +104,42 @@ footer{margin-top:24px}
 @media(max-width:850px){.tab-groups{grid-template-columns:1fr;gap:10px}.tab-group{border-right:0;border-bottom:1px solid #4d2938;padding:8px 4px 12px}.tab-group:last-child{border-bottom:0}.tabs{gap:5px}}
 @media(max-width:760px){.wrap{width:min(100% - 24px,700px)}.hero{min-height:350px;padding:45px 0 28px}.hero-inner{padding:30px 18px}.nav-shell{top:5px;padding:9px;margin-bottom:18px}.tab{font-size:9px;padding:9px 8px}.panel{padding:30px 20px}.panel:before{inset:6px}.panel>p{font-size:13px;line-height:1.85}.panel>h3{margin-top:27px;font-size:17px}.section-lead{padding:17px 16px}.panel>.cards{grid-template-columns:1fr}.card{min-height:0}.quote{padding:17px;font-size:15px}}
 
+
+/* Identité visuelle dorée : or ancien, laiton et parchemin sur fond sombre */
+:root{--bg:#100e0a;--panel:#1b1710;--panel2:#282116;--red:#b58a3d;--red2:#f1d38b;--pale:#f3ead6;--muted:#c0b18f;--line:#70572c;--gold:#e6c77d}
+body{background:radial-gradient(ellipse at 50% -10%,#80602b55,transparent 48%),radial-gradient(ellipse at 90% 60%,#60471f33,transparent 35%),linear-gradient(145deg,#100e0a,#17130d 55%,#0b0907)}
+body:before{background-image:radial-gradient(#f0d18a 0.65px,transparent .9px);opacity:.16}
+body:after{background:radial-gradient(ellipse at 18% 25%,transparent 0 12%,#d4aa5522 12.2% 12.5%,transparent 12.8% 23%,#d4aa5514 23.2% 23.5%,transparent 23.8%),radial-gradient(ellipse at 82% 72%,transparent 0 16%,#d4aa5520 16.2% 16.5%,transparent 16.8% 29%,#d4aa5512 29.2% 29.5%,transparent 29.8%)}
+.hero:before,.hero:after{border-color:#d2ad5b88;box-shadow:inset 0 0 45px #c79b4422,0 0 55px #c79b4422}
+.hero:before{background:radial-gradient(circle at 35% 30%,#fff0c477,transparent 17%),radial-gradient(circle at 65% 70%,#b58a3d66,transparent 55%,#8d682c22)}
+.hero:after{background:radial-gradient(circle at 30% 25%,#fff1c877,transparent 18%),radial-gradient(circle at 65% 70%,#b58a3d66,transparent 60%)}
+.hero-inner{border-color:#a9884c;background:linear-gradient(145deg,#211b10ed,#100e0aef);box-shadow:0 25px 90px #000b,inset 0 0 45px #d2a84b12}
+.hero-inner:before{border-color:#a8874b66}
+h1{color:#f5dfaa;text-shadow:0 0 28px #d2a84b55}
+.subtitle{color:#ded0ae}.motto{color:#e4c47d}
+.identity span{border-color:#91703b;background:#282014;color:#f4dfae}
+.nav-shell{border-color:#8c6b37;background:#17130ded}
+.nav-title{color:#d8b66d}.tab-group{border-color:#66502c}.tab-group>span{color:#b79a60}
+.tab{border-color:#5b4829;background:#211b11;color:#e0d2b2}
+.tab:hover,.tab[aria-selected=true]{border-color:#e0bd69;color:#fff0c7;background:#3a2d18;box-shadow:inset 0 -2px #d9b45e}
+.panel{border-color:#8a6b39;background:linear-gradient(145deg,#211b11ef,#14110bf7);box-shadow:0 20px 60px #0009,inset 0 0 45px #d2a84b0b}
+.panel:before{border-color:#80633266}
+.kicker{color:#e0c27b;border-color:#96753e}
+h2{color:#f0d89e;border-color:#806333}
+h3{color:#e4c47d}
+strong{color:#f3d996}
+li{border-color:#544125;border-left-color:#d4ad5b;background:#251e13;color:#e1d4b8}
+.quote{border-left-color:#dfbd70;background:#302616;color:#f0dfb8}
+.card{border-color:#6e572f;background:linear-gradient(145deg,#2b2417,#1a160f)}
+.card .num{color:#d8b66d}.card b{color:#f0dba9}.card p{color:#d1c3a2}
+.orb{border-color:#e3c16b;background:radial-gradient(circle at 32% 25%,#fff5d5 0 4%,#e8c777aa 12%,#96702e 45%,#302313 76%);box-shadow:inset -12px -14px 28px #140f0799,0 0 24px #d8b45a44;color:#fff0c9}
+.note{border-color:#6e572f;background:#1a160f;color:#cbbd9e}
+.section-lead{border-color:#6b552f;background:linear-gradient(110deg,#302615aa,#1b160faa);border-left-color:#d7b45e}
+.panel>h3{border-color:#66502d}.panel>h3:before{background:#e2bf69;box-shadow:0 0 10px #d5aa4f}
+.panel .orb-row{border-color:#6b552f;background:#19150e}
+footer{border-color:#6b552f;color:#b29b6c}
+@media(max-width:850px){.tab-group{border-bottom-color:#59462a}}
+
 </style>
 </head>
 <body>
@@ -112,8 +148,8 @@ footer{margin-top:24px}
 <div class="hero-inner">
 <div class="eyebrow">Dossier personnel · Archives démoniaques</div>
 <h1>RYUMEI</h1>
-<p class="subtitle">Là où les autres voient une simple sphère, Ryumei voit une possibilité. Son pouvoir ne repose pas sur la brutalité, mais sur l'art de façonner l'espace, de détourner l'attention et de transformer l'imprévisible en avantage.</p>
-<div class="motto">« Tout ce qui semble léger peut porter un poids immense. »</div>
+<p class="subtitle">Ryumei ne cherche plus seulement sa place parmi les démons : il veut imposer sa vision d’un monde purgé de ceux qu’il juge indignes. Derrière ses sphères dorées se cache une ambition froide, méthodique et dangereusement absolue.</p>
+<div class="motto">« L’or ne brille jamais autant que lorsqu’il annonce la fin d’un ancien ordre. »</div>
 <div class="identity"><span>Pouvoir sanguinaire · Ballon</span><span>Profil RP</span><span>Ryumei</span></div>
 </div>
 </div>
@@ -139,20 +175,20 @@ footer{margin-top:24px}
 </div>
 </nav>
 <main>
-<p class="intro">Ce dossier retrace le parcours de Ryumei, les raisons qui le poussent à avancer et la manière dont il envisage son pouvoir sanguinaire. Il ne s'agit pas d'un personnage sans défaut : ses choix, ses contradictions et ses rencontres auront autant d'importance que ses capacités.</p>
+<p class="intro">Ce dossier présente Ryumei, son histoire fragmentée, ses convictions radicales et son pouvoir sanguinaire du Ballon. Son ambition est sombre, sa vision du monde profondément contestable, et son évolution dépendra des conséquences de ses choix en RP.</p>
 <section class="panel active" id="presentation" role="tabpanel">
 <div class="kicker">I · Identité</div><h2>Qui est Ryumei ?</h2>
 <p>Ryumei est un démon dont le calme apparent dissimule un esprit constamment en mouvement. Il observe les personnes, les lieux et les situations avant de prendre une décision. Il n'a pas besoin d'occuper toute la pièce pour se faire remarquer : il préfère comprendre ce qui l'entoure, puis intervenir au moment où son action peut réellement changer le cours des choses.</p>
 <p>Son pouvoir sanguinaire, celui du <strong>Ballon</strong>, reflète précisément cette façon de penser. À première vue, ses créations peuvent sembler presque innocentes, légères et fragiles. Pourtant, Ryumei a appris à ne jamais sous-estimer ce qui paraît insignifiant. Une sphère peut détourner un regard, masquer un mouvement, gêner une progression ou devenir un point d'appui inattendu. Il aime cette opposition entre l'apparence et la fonction.</p>
 <p>Sa curiosité est presque méthodique. Il cherche à comprendre les règles d'une situation, remarque les détails que d'autres négligent et préfère poser une question plutôt que prétendre connaître une réponse. Cette habitude se retrouve autant dans ses conversations que dans sa manière d'utiliser son pouvoir.</p>
 <p>Son rapport aux autres reste ambivalent. Il aimerait pouvoir compter sur quelqu'un sans devoir constamment s'interroger sur ses intentions. Pourtant, son manque de souvenirs et l'incertitude entourant sa transformation l'ont rendu prudent. Il peut se montrer chaleureux lorsqu'il se sent en confiance, puis redevenir silencieux dès qu'une question touche à son identité. Il désire trouver sa place, tout en redoutant de dépendre de ceux qui pourraient la lui offrir.</p>
-<p>Il ne cherche pas à être considéré comme le démon le plus impressionnant. Il veut devenir quelqu'un dont la présence compte, un individu capable de réfléchir sous pression et de trouver une issue lorsque les autres n'en voient plus. Il sait qu'il lui reste beaucoup à apprendre et que son pouvoir ne pourra jamais compenser un manque de jugement.</p>
+<p>Il ne cherche plus seulement à être considéré comme un démon impressionnant. Il veut devenir une figure capable de peser sur l’avenir de son peuple et d’imposer sa conception de l’ordre. Sa conviction la plus extrême est que la race qu’il considère comme inférieure ne devrait plus avoir de place dans le monde qu’il imagine : il souhaite la voir disparaître définitivement. Cette pensée constitue une idéologie propre à son personnage, radicale et inquiétante, et non une vérité que le récit présente comme juste. Ryumei croit que cette disparition mettrait fin à un ordre qu’il juge corrompu ; il refuse encore d’envisager pleinement les conséquences humaines, morales et politiques d’une telle obsession.</p>
 <div class="cards">
 <div class="card"><span class="num">01 · NATURE</span><b>Observateur</b><p>Il prend le temps de comprendre avant de se dévoiler.</p></div>
 <div class="card"><span class="num">02 · TEMPÉRAMENT</span><b>Mesuré</b><p>Il préfère la maîtrise et la réflexion aux réactions précipitées.</p></div>
 <div class="card"><span class="num">03 · CONVICTION</span><b>Ingéniosité</b><p>Une situation difficile peut encore offrir une solution inattendue.</p></div>
 </div>
-<div class="quote">Ryumei ne veut pas être celui qui fait le plus de bruit. Il veut être celui dont on remarque l'absence lorsque tout devient compliqué.</div>
+<div class="quote">Ryumei veut que son nom soit associé à un nouvel ordre — même si personne ne peut encore dire quel prix cette ambition exigera.</div>
 </section>
 <section class="panel" id="histoire" role="tabpanel">
 <div class="kicker">II · Parcours</div><h2>Une mémoire presque effacée</h2>
@@ -177,6 +213,8 @@ footer{margin-top:24px}
 <li><strong>Persévérance :</strong> lorsqu'un objectif a du sens à ses yeux, il peut s'y consacrer longtemps.</li>
 <li><strong>Réserve :</strong> il parle peu de son passé et garde certaines pensées pour lui.</li>
 </ul>
+<h3>Ses convictions les plus sombres</h3>
+<p>Ryumei nourrit une hostilité profonde envers la race qu’il considère comme inférieure. À ses yeux, la coexistence ne peut mener qu’à la faiblesse et à la répétition des conflits. Il ne parle pas de cette conviction à la légère : elle structure sa vision de l’avenir et peut le pousser à juger les individus avant même de les connaître. Cette certitude est aussi l’une de ses failles majeures. Elle l’empêche parfois de voir les nuances, les actes individuels et les contradictions de ceux qu’il condamne collectivement.</p>
 <h3>Ses points faibles</h3>
 <ul>
 <li><strong>Méfiance excessive :</strong> il peut interpréter la prudence des autres comme un manque de sincérité.</li>
@@ -188,7 +226,7 @@ footer{margin-top:24px}
 <p>Ces défauts ne sont pas destinés à disparaître au fil de quelques scènes. Ils doivent avoir des conséquences sur ses relations et ses décisions. Ryumei pourra progresser, mais il devra aussi accepter que certaines erreurs ne se corrigent pas immédiatement.</p>
 <h3>Son comportement avec les autres</h3>
 <p>Avec les inconnus, Ryumei se montre poli mais rarement expansif. Il écoute avant de dévoiler ses intentions. Avec ses alliés, il cherche à se rendre utile et apprécie les relations dans lesquelles chacun peut compter sur l'autre. Face à un rival, son calme peut laisser place à une détermination froide. Il respecte les personnes qui assument leurs décisions, même lorsqu'il n'est pas d'accord avec elles.</p>
-<p>Sa loyauté n'est pas automatique : elle se construit par la confiance, la cohérence et les actes. Une trahison pourrait le rendre particulièrement méfiant, tandis qu'une preuve sincère de confiance pourrait l'amener à se dévoiler davantage.</p>
+<p>Sa loyauté n’est pas automatique : elle se construit par la confiance, la cohérence et les actes. Une trahison pourrait le rendre particulièrement méfiant. Son idéologie, elle, le rend parfois incapable d’accorder la même valeur à tous les individus : il devra tôt ou tard faire face aux contradictions que cette posture provoque, notamment lorsqu’une personne qu’il respecte appartient au groupe qu’il condamne.</p>
 </section>
 <section class="panel" id="pouvoir" role="tabpanel">
 <div class="kicker">IV · Pouvoir sanguinaire</div><h2>Le Ballon — l'art de donner forme à l'imprévisible</h2>
@@ -225,6 +263,8 @@ footer{margin-top:24px}
 <p>Une autre motivation importante est la recherche de reconnaissance. Ryumei ne veut pas être apprécié par peur ou par obligation. Il souhaite que les autres reconnaissent son intelligence, sa créativité et la valeur de ses efforts. Il veut pouvoir construire des relations dans lesquelles il n'a pas besoin de jouer un rôle en permanence.</p>
 <h3>Servir le Maître et mériter sa confiance</h3>
 <p>Parmi ses objectifs, une ambition occupe une place particulière : se montrer digne de la confiance du Maître — gloire à son nom. Ryumei ne voit pas cela comme un simple titre, mais comme un engagement qui doit se prouver dans la durée.</p>
+<h3>Faire disparaître ce qu’il juge inférieur</h3>
+<p>La motivation la plus radicale de Ryumei est liée à sa conception de la hiérarchie entre les races. Il estime que la race qu’il qualifie d’inférieure doit disparaître pour de bon et rêve d’un monde où elle ne pourrait plus remettre en question la domination démoniaque. Il ne présente pas cette idée comme un simple emportement : c’est une conviction froide, qu’il justifie à ses propres yeux par sa volonté de mettre fin à un ordre qu’il méprise. Cette obsession peut le rendre injuste, isoler Ryumei de certains alliés et provoquer des conflits avec ceux qui refusent sa vision. Elle devra être explorée en RP par les débats, les choix et leurs conséquences, sans transformer les autres personnages en simples figurants de son idéologie.</p>
 <h3>Se confronter aux autres</h3>
 <p>Enfin, il souhaite rencontrer des individus capables de remettre ses certitudes en question. Des alliés, des rivaux, des adversaires ou de simples connaissances pourront faire évoluer sa vision du monde. Il ne veut pas que son parcours soit écrit d'avance : les événements du serveur doivent pouvoir modifier ses priorités, ses opinions et même ses objectifs.</p>
 <h3>Ce que représente réellement le cercle privé</h3>
@@ -240,6 +280,8 @@ footer{margin-top:24px}
 <div class="card"><span class="num">À MOYEN TERME</span><b>Se construire</b><p>Nouer des relations, gagner en expérience et trouver sa place sans chercher à brûler les étapes.</p></div>
 <div class="card"><span class="num">À LONG TERME</span><b>Marquer son parcours</b><p>Développer une identité propre et devenir un démon dont les choix ont un véritable poids dans le monde RP.</p></div>
 </div>
+<h3>Imposer sa vision du monde</h3>
+<p>À long terme, Ryumei veut contribuer à un ordre dans lequel les démons ne seraient plus, selon sa vision, menacés ou remis en question par la race qu’il juge inférieure. Il souhaite gagner assez d’influence pour que ses convictions soient entendues et que son nom compte dans les décisions importantes. Il ne sait pas encore si cette ambition le rapprochera du Maître — gloire à son nom — ou si ses excès finiront par le mettre en opposition avec d’autres démons. Cette incertitude est volontaire : le RP déterminera jusqu’où il ira et ce que ses choix lui coûteront.</p>
 <h3>Des scènes variées, au-delà du combat</h3>
 <p>Ryumei aimerait également participer à des scènes qui ne reposent pas uniquement sur les affrontements. Il souhaite prendre part à des négociations, des enquêtes, des alliances fragiles, des rivalités et des événements où les décisions ont des conséquences durables. Le pouvoir du Ballon lui offre une manière originale d'interagir avec le décor et les autres personnages ; il veut exploiter cette dimension créative.</p>
 <h3>Une trajectoire qui reste ouverte</h3>
@@ -272,7 +314,7 @@ footer{margin-top:24px}
 <section class="panel" id="conclusion" role="tabpanel">
 <div class="kicker">VIII · Dernières paroles</div><h2>Un avenir encore à écrire</h2>
 <p>Ryumei est un personnage en construction. Son passé explique une partie de ses réactions, mais ne doit pas déterminer à lui seul tout ce qu'il deviendra. Il possède des qualités, des défauts, des envies et des contradictions qui pourront être révélés au fil des scènes.</p>
-<p>Le pouvoir du Ballon lui offre un terrain d'expression singulier : un pouvoir qui peut sembler léger, mais qui demande réflexion, précision et créativité. Ryumei souhaite en découvrir toutes les possibilités sans oublier que la maîtrise se gagne avec le temps.</p>
+<p>Le pouvoir du Ballon lui offre un terrain d’expression singulier : un pouvoir qui peut sembler léger, mais qui demande réflexion, précision et créativité. Ryumei souhaite en découvrir toutes les possibilités. Ses sphères dorées sont devenues, à ses yeux, le symbole de l’ordre qu’il veut bâtir : séduisant en apparence, rigoureux dans sa forme, mais traversé par une idéologie qui pourrait le conduire à sa propre chute.</p>
 <p>Il ne demande pas que l'on considère son parcours comme exceptionnel avant même qu'il ait commencé. Il souhaite simplement avoir l'occasion de le construire, de rencontrer des personnages qui le feront évoluer et de laisser ses décisions donner un sens à son histoire.</p>
 <div class="quote">« Une sphère peut s'élever, éclater ou disparaître. Ce qui compte, c'est ce qu'on décide d'en faire avant qu'elle ne retombe. »</div>
 <div class="note">Dossier de Ryumei · Pouvoir sanguinaire du Ballon</div>
