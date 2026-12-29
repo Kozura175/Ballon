@@ -592,12 +592,21 @@ footer{border-color:#79223b;color:#b27d8b}
 @media(max-width:620px){.combat-visual{height:220px}.combat-sigil{width:82px;height:82px}.combat-halo{width:72%;left:14%}}
 @media(prefers-reduced-motion:reduce){.combat-visual:before,.combat-visual:after,.combat-halo,.combat-glow{animation:none}}
 \n
-/* GIF direct du combat de Susamaru contre Nezuko */
-.combat-gif-frame{width:min(900px,100%);margin:28px auto 36px;padding:10px;border:1px solid #d52d51;border-radius:9px;background:linear-gradient(145deg,#260914,#090509 65%,#310b19);box-shadow:0 20px 55px #000b,0 0 34px #e31f4a35}
-.combat-gif-frame img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#050306;border-radius:5px}
-.combat-gif-credit{margin:8px 3px 0;text-align:right;color:#c98c99;font-size:10px;letter-spacing:.04em}
+/* Cadre d'archives de combat — visuel responsive et élégant */
+.combat-gif-frame{position:relative;width:min(940px,100%);margin:34px auto 42px;padding:12px;border:1px solid #c73550;border-radius:10px;background:linear-gradient(145deg,#2b0b17,#0b060a 58%,#260914);box-shadow:0 24px 65px #000c,0 0 38px #ec31552b,inset 0 0 28px #ec315512;overflow:hidden}
+.combat-gif-frame:before{content:"";position:absolute;inset:7px;border:1px solid #a62b455c;border-radius:6px;pointer-events:none;z-index:2}
+.combat-gif-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:4px 8px 12px;color:#ff9aaa;font:10px Cinzel,serif;letter-spacing:.2em}
+.combat-gif-stage{position:relative;display:grid;place-items:center;min-height:220px;overflow:hidden;border:1px solid #7e293e;border-radius:6px;background:radial-gradient(ellipse at center,#541326,#160811 68%,#080508)}
+.combat-gif-stage:before,.combat-gif-stage:after{content:"";position:absolute;width:72%;aspect-ratio:1;border:1px solid #ef526733;border-radius:50%;box-shadow:0 0 0 12px #ef52630a,0 0 0 28px #ef526308;animation:archivePulse 7s ease-in-out infinite}
+.combat-gif-stage:after{width:48%;animation-delay:-3.5s;transform:rotate(45deg);border-style:dashed}
+.combat-gif-stage img{position:relative;z-index:1;display:block;width:100%;height:auto;max-height:510px;object-fit:contain;background:#080508}
+.combat-fallback{position:relative;z-index:1;padding:35px 20px;text-align:center;color:#ffdce2;font:clamp(18px,3vw,27px) Cinzel,serif;letter-spacing:.12em;text-shadow:0 0 20px #f04468}
+.combat-fallback small{display:block;margin-top:12px;color:#d7aab4;font:11px Manrope,sans-serif;letter-spacing:.08em}
+.combat-gif-credit{margin:9px 5px 0;text-align:right;color:#c98c99;font-size:10px}
 .combat-gif-credit a{color:#ffb0bd;text-decoration:none}
-@media(max-width:620px){.combat-gif-frame{padding:6px}.combat-gif-frame img{max-height:340px}}
+@keyframes archivePulse{50%{transform:scale(1.06) rotate(12deg);opacity:.55}}
+@media(max-width:620px){.combat-gif-frame{padding:7px;margin:25px auto 30px}.combat-gif-heading{font-size:8px;letter-spacing:.12em}.combat-gif-stage{min-height:180px}.combat-gif-stage img{max-height:340px}}
+@media(prefers-reduced-motion:reduce){.combat-gif-stage:before,.combat-gif-stage:after{animation:none}}
 </style>
 </head>
 <body>
@@ -650,8 +659,12 @@ footer{border-color:#79223b;color:#b27d8b}
 <h3>Affrontements remportés</h3>
 <p>Au cours de cette journée, Ryumei a également pris part à plusieurs affrontements et affirme avoir pu <strong>abattre plusieurs pourfendeurs puissants</strong>. Ces victoires constituent un fait marquant de son activité et viennent s'ajouter aux missions et renseignements consignés dans ce rapport.</p>
 <div class="combat-gif-frame">
-  <img src="https://gifdb.com/images/branded/high/demon-slayer-fighting-susamaru-vs-nezuko-eeec5mu7fmhd9jpo.gif" alt="Susamaru et Nezuko dans leur affrontement animé" loading="eager" decoding="async">
-  <div class="combat-gif-credit">GIF : <a href="https://gifdb.com/gif/demon-slayer-fighting-susamaru-vs-nezuko-eeec5mu7fmhd9jpo.html" target="_blank" rel="noopener noreferrer">GIFDB</a></div>
+  <div class="combat-gif-heading"><span>ARCHIVES VISUELLES</span><span>RYUMEI · AFFRONTEMENTS</span></div>
+  <div class="combat-gif-stage">
+    <img id="susamaru-combat" src="https://demon-slayer-wiki.vercel.app/images/Susamaru_attacking_Tanjiro.gif" alt="Susamaru pendant son affrontement animé" loading="eager" decoding="async">
+    <div class="combat-fallback" id="combat-fallback" hidden>ARCHIVES DE SUSAMARU<small>Le visuel animé est temporairement indisponible.</small></div>
+  </div>
+  <div class="combat-gif-credit">Archives de l’anime · Susamaru</div>
 </div>
 <h3>Interrogatoire et renseignements recueillis</h3>
 <p>Au fil de la journée, Ryumei a également pu mener un interrogatoire auprès d'un pourfendeur nommé <strong>Kyoki, surnommé « La Bête »</strong>. Cet échange a permis d'obtenir plusieurs renseignements et de recueillir progressivement des noms associés à des combattants réputés très puissants.</p>
@@ -676,6 +689,19 @@ function selectPanel(id){
  panels.forEach(p=>p.classList.toggle('active',p.id===id));
 }
 tabs.forEach(tab=>tab.addEventListener('click',()=>selectPanel(tab.dataset.tab)));
+const combatImage=document.getElementById('susamaru-combat');
+const combatFallback=document.getElementById('combat-fallback');
+if(combatImage){
+  combatImage.addEventListener('error',()=>{
+    if(combatImage.dataset.fallback!=='used'){
+      combatImage.dataset.fallback='used';
+      combatImage.src='https://demon-slayer-wiki.vercel.app/images/Susamaru_anime.png';
+    }else{
+      combatImage.hidden=true;
+      combatFallback.hidden=false;
+    }
+  });
+}
 </script>
 </body>
 </html>
