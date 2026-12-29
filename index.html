@@ -591,7 +591,17 @@ footer{border-color:#79223b;color:#b27d8b}
 @keyframes glowSweep{0%,100%{opacity:.2;transform:translateX(-20%)}50%{opacity:1;transform:translateX(20%)}}
 @media(max-width:620px){.combat-visual{height:220px}.combat-sigil{width:82px;height:82px}.combat-halo{width:72%;left:14%}}
 @media(prefers-reduced-motion:reduce){.combat-visual:before,.combat-visual:after,.combat-halo,.combat-glow{animation:none}}
-\n</style>
+\n
+/* Lecteur vidéo de l'affrontement */
+.combat-video-frame{width:min(900px,100%);margin:28px auto 36px;padding:12px;border:1px solid #a92746;border-radius:10px;background:linear-gradient(145deg,#260914,#0a0609 60%,#310b19);box-shadow:0 20px 55px #000b,0 0 34px #e31f4a35,inset 0 0 25px #e31f4a18}
+.combat-video-top{display:flex;justify-content:space-between;gap:12px;padding:3px 4px 11px;color:#ff9aaa;font-size:.7rem;letter-spacing:.18em;font-weight:800}
+.combat-video{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border:1px solid #7d2940;border-radius:6px;background:#050306}
+.combat-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.combat-video-link{display:block;width:fit-content;margin:11px auto 2px;color:#ffc0ca;text-decoration:none;font-size:.82rem;letter-spacing:.04em}
+.combat-video-link:hover{color:#fff;text-shadow:0 0 12px #ff4569}
+@media(max-width:620px){.combat-video-frame{padding:7px}.combat-video-top{font-size:.58rem;letter-spacing:.1em}}
+
+</style>
 </head>
 <body>
 <header class="hero">
@@ -642,9 +652,12 @@ footer{border-color:#79223b;color:#b27d8b}
 <div class="quote">Une journée consacrée à la préparation, à la surveillance et à la transmission du savoir.</div>
 <h3>Affrontements remportés</h3>
 <p>Au cours de cette journée, Ryumei a également pris part à plusieurs affrontements et affirme avoir pu <strong>abattre plusieurs pourfendeurs puissants</strong>. Ces victoires constituent un fait marquant de son activité et viennent s'ajouter aux missions et renseignements consignés dans ce rapport.</p>
-<div class="combat-visual" role="img" aria-label="Sceau démoniaque écarlate et aura rouge abstraite">
-  <div class="combat-halo"></div><div class="combat-sigil"><span></span><i></i><b></b></div>
-  <div class="combat-glow"></div>
+<div class="combat-video-frame">
+  <div class="combat-video-top"><span>ARCHIVES VISUELLES</span><span>RYUMEI · AFFRONTEMENTS</span></div>
+  <div class="combat-video">
+    <iframe src="https://www.youtube-nocookie.com/embed/aBsZ24yzO18?rel=0" title="Susamaru dans un affrontement de Demon Slayer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </div>
+  <a class="combat-video-link" href="https://www.youtube.com/watch?v=aBsZ24yzO18" target="_blank" rel="noopener noreferrer">Ouvrir la vidéo sur YouTube ↗</a>
 </div>
 <h3>Interrogatoire et renseignements recueillis</h3>
 <p>Au fil de la journée, Ryumei a également pu mener un interrogatoire auprès d'un pourfendeur nommé <strong>Kyoki, surnommé « La Bête »</strong>. Cet échange a permis d'obtenir plusieurs renseignements et de recueillir progressivement des noms associés à des combattants réputés très puissants.</p>
