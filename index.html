@@ -219,6 +219,51 @@ footer{width:min(1080px,calc(100% - 48px));margin:28px auto 0;padding:28px 12px 
  footer{width:calc(100% - 28px);font-size:8px;line-height:1.8}
 }
 
+
+/* Finition prestige — Codex des archives de Ryumei */
+:root{--gold-bright:#f4d995;--gold-soft:#b99555}
+body{background-image:radial-gradient(ellipse at 50% 8%,#b18a3d20,transparent 38%),radial-gradient(ellipse at 0% 85%,#8d67251c,transparent 34%),radial-gradient(ellipse at 100% 35%,#9a74251a,transparent 30%),linear-gradient(145deg,#090806,#17130c 52%,#090806)}
+body:before{opacity:.12;background-size:27px 27px}
+.hero{min-height:455px}
+.hero-inner{overflow:hidden;border:1px solid #c09b5c;background:linear-gradient(135deg,#282113f5,#100e09f5 65%,#21190d);box-shadow:0 28px 90px #000c,0 0 55px #c79b4420,inset 0 0 70px #d4b46a0c}
+.hero-inner:before{inset:12px;border:1px solid #a9874d77}
+.hero-inner:after{content:"✦  ✧  ✦";bottom:13px;font-size:12px;letter-spacing:13px;background:transparent;color:#e7c77f;text-shadow:0 0 14px #e7c77f88}
+.eyebrow{letter-spacing:.32em;color:#d9bd7d}
+h1{font-size:clamp(48px,9vw,92px);letter-spacing:.16em;background:linear-gradient(180deg,#fff1c8,#d6b66e 58%,#987238);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 5px 16px #c69d4b33)}
+.subtitle{font-size:14px;letter-spacing:.015em}
+.motto{font-size:12px;letter-spacing:.24em;color:#e7cc8e}
+.identity span{border-color:#9c7b43;background:#211a0f;box-shadow:inset 0 1px #fff2;color:#f1dfb6}
+.nav-shell{border-color:#a08149;background:#100e0bea;box-shadow:0 16px 42px #000b,0 0 22px #c79b4410}
+.nav-title{color:#e5c77e;letter-spacing:.34em}
+.tab{border-color:#66512e;background:linear-gradient(180deg,#282114,#19150e);box-shadow:inset 0 1px #fff1;transition:transform .2s,border-color .2s,background .2s,box-shadow .2s}
+.tab:hover{transform:translateY(-2px)}
+.tab:hover,.tab[aria-selected=true]{border-color:#e0c078;background:linear-gradient(180deg,#49371c,#2a2113);box-shadow:inset 0 -2px #e0c078,0 4px 16px #0006;color:#fff0c8}
+.intro{color:#d8c9a8}
+.panel{overflow:hidden;border:1px solid #a1844e;background:linear-gradient(145deg,#211b11f7,#100e09fa);box-shadow:0 26px 75px #000b,inset 0 0 70px #c79b440d}
+.panel:before{inset:11px;border:1px solid #9a794344}
+.panel:after{content:"✦";position:absolute;right:28px;top:22px;color:#b99655;font-size:18px;opacity:.7}
+.panel>.kicker{color:#f0d48d;letter-spacing:.32em}
+.panel h2{color:#f4dfaa;text-shadow:0 3px 20px #c79b4422;border-bottom-color:#9b7b43}
+.panel>h3{color:#e9cb83;letter-spacing:.045em}
+.panel>h3:before{width:7px;height:7px;background:#e8c879;box-shadow:0 0 13px #e8c87988}
+.panel>p{color:#e0d4bb}
+.section-lead{background:linear-gradient(110deg,#3a2e19aa,#1b160df2);border-color:#806638;border-left-color:#e3c477;box-shadow:inset 0 1px #fff1,0 10px 28px #0003}
+.section-lead p{color:#eadfca}
+.cards{gap:17px}
+.card{position:relative;overflow:hidden;border:1px solid #806638;background:linear-gradient(145deg,#302718,#17130d);box-shadow:inset 0 1px #fff2,0 12px 25px #0004;transition:transform .22s,border-color .22s,box-shadow .22s}
+.card:before{content:"";position:absolute;inset:6px;border:1px solid #a4864a33;pointer-events:none}
+.card:after{content:"";position:absolute;width:110px;height:110px;right:-60px;top:-65px;border:1px solid #d5b66b33;border-radius:50%;box-shadow:0 0 0 9px #d5b66b09,0 0 0 19px #d5b66b06}
+.card:hover{transform:translateY(-4px);border-color:#d6b66e;box-shadow:inset 0 1px #fff2,0 17px 32px #0006,0 0 20px #c79b4415}
+.card .num{color:#e8c978;letter-spacing:.25em}
+.card b{color:#f5e4b9;font-size:15px}
+.card p{color:#d7c9a9}
+.quote{border:1px solid #856a39;border-left:3px solid #e4c477;background:linear-gradient(100deg,#3a2d19,#211a10);color:#f4e4bf;box-shadow:0 10px 28px #0003}
+li{border-color:#65502d;border-left-color:#d6b66e;background:linear-gradient(100deg,#2c2417,#1b170f);color:#e4d8bd}
+strong{color:#f2d995}
+.note{border-color:#806638;background:#17140d;color:#d8c69b}
+footer{color:#c8ad70;letter-spacing:.28em}
+@media(max-width:560px){.hero{min-height:370px}.hero-inner:after{letter-spacing:7px}.panel:after{right:18px;top:15px;font-size:14px}.card:hover{transform:none}}
+
 </style>
 </head>
 <body>
