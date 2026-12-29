@@ -427,6 +427,68 @@ footer{border-color:#772337;color:#df8790}
  .temari-scene:before,.temari-scene:after{opacity:.12}
 }
 
+
+/* Finition avancée — sceau écarlate de Ryumei */
+:root{scroll-behavior:smooth}
+body{background-attachment:fixed}
+body:before{animation:emberDrift 24s linear infinite}
+@keyframes emberDrift{from{background-position:0 0}to{background-position:31px 62px}}
+.hero{min-height:500px}
+.hero-inner{position:relative}
+.hero-inner:after{
+ content:"";position:absolute;z-index:-1;right:7%;top:50%;width:clamp(170px,25vw,285px);aspect-ratio:1;
+ transform:translateY(-50%);border-radius:50%;
+ border:1px solid #ff647466;
+ background:
+  radial-gradient(circle,transparent 0 42%,#f33b5422 43% 44%,transparent 45% 57%,#f33b5422 58% 59%,transparent 60%),
+  repeating-conic-gradient(from 0deg,transparent 0deg 14deg,#f33b541c 14.5deg 15deg,transparent 15.5deg 30deg);
+ box-shadow:0 0 45px #e21d3620,inset 0 0 35px #e21d3615;
+ pointer-events:none;animation:sealTurn 48s linear infinite;
+}
+@keyframes sealTurn{to{rotate:360deg}}
+.hero-inner h1{position:relative;z-index:1}
+.hero-inner .subtitle,.hero-inner .motto,.hero-inner .identity{position:relative;z-index:1}
+.temari-ball{transition:filter .25s,scale .25s}
+.temari-ball:hover{filter:brightness(1.22) saturate(1.3);scale:1.07}
+.temari-one{animation-duration:7s}
+.temari-two{animation-duration:9s}
+.temari-three{animation-duration:6s}
+.nav-shell{backdrop-filter:blur(12px)}
+.tab{position:relative;overflow:hidden}
+.tab:after{
+ content:"";position:absolute;inset:0;transform:translateX(-120%);
+ background:linear-gradient(100deg,transparent,#ffb8bd22,transparent);
+ transition:transform .55s ease;pointer-events:none
+}
+.tab:hover:after{transform:translateX(120%)}
+.panel{box-shadow:0 28px 80px #000d,inset 0 0 70px #d20d2b14,0 0 28px #e21d360b}
+.panel>.kicker{display:inline-block;border-radius:2px;letter-spacing:.22em}
+.panel>h3{margin-top:34px}
+.cards{align-items:stretch}
+.card{display:flex;flex-direction:column;gap:10px;min-height:150px}
+.card .num{font-size:10px;letter-spacing:.2em}
+.card b{font-size:16px}
+.card p{margin-top:auto;line-height:1.65}
+.card:before{inset:7px}
+.card:after{width:135px;height:135px;right:-78px;top:-84px;border-color:#ff8a963f;box-shadow:0 0 0 10px #e21d360b,0 0 0 22px #e21d3608}
+.section-lead{padding:24px 28px}
+.section-lead p{line-height:1.85}
+.quote{padding:22px 42px;text-align:center;letter-spacing:.025em;line-height:1.8}
+.note{text-align:center;letter-spacing:.04em;padding:14px 18px}
+.intro{max-width:760px;margin:26px auto 22px;text-align:center;line-height:1.8}
+footer{padding:35px 12px 24px;text-align:center}
+@media(max-width:760px){
+ .hero{min-height:410px}
+ .hero-inner:after{right:50%;top:50%;transform:translate(50%,-50%);width:190px;opacity:.65}
+ .hero-inner{padding:36px 22px}
+ .section-lead{padding:19px}
+ .quote{padding:19px 25px}
+}
+@media(prefers-reduced-motion:reduce){
+ body:before,.hero-inner:after{animation:none}
+ .tab:after{display:none}
+}
+
 </style>
 </head>
 <body>
