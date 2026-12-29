@@ -661,7 +661,7 @@ footer{border-color:#79223b;color:#b27d8b}
 <div class="combat-gif-frame">
   <div class="combat-gif-heading"><span>ARCHIVES VISUELLES</span><span>RYUMEI · AFFRONTEMENTS</span></div>
   <div class="combat-gif-stage">
-    <img id="susamaru-combat" src="https://demon-slayer-wiki.vercel.app/images/Susamaru_attacking_Tanjiro.gif" alt="Susamaru pendant son affrontement animé" loading="eager" decoding="async">
+    <img id="susamaru-combat" src="https://media1.tenor.com/m/iYH7ipY5zkMAAAAd/susamaru-temari-balls.gif" alt="Susamaru pendant son affrontement animé" loading="eager" decoding="async">
     <div class="combat-fallback" id="combat-fallback" hidden>ARCHIVES DE SUSAMARU<small>Le visuel animé est temporairement indisponible.</small></div>
   </div>
   <div class="combat-gif-credit">Archives de l’anime · Susamaru</div>
@@ -693,14 +693,9 @@ const combatImage=document.getElementById('susamaru-combat');
 const combatFallback=document.getElementById('combat-fallback');
 if(combatImage){
   combatImage.addEventListener('error',()=>{
-    if(combatImage.dataset.fallback!=='used'){
-      combatImage.dataset.fallback='used';
-      combatImage.src='https://demon-slayer-wiki.vercel.app/images/Susamaru_anime.png';
-    }else{
-      combatImage.hidden=true;
-      combatFallback.hidden=false;
-    }
-  });
+    combatImage.hidden=true;
+    if(combatFallback) combatFallback.hidden=false;
+  },{once:true});
 }
 </script>
 </body>
