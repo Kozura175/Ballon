@@ -489,6 +489,34 @@ footer{padding:35px 12px 24px;text-align:center}
  .tab:after{display:none}
 }
 
+
+/* Portrait de référence — Susamaru et l'héritage du temari */
+.susamaru-feature{
+ width:100%;max-width:1080px;margin:0 auto 30px;display:grid;
+ grid-template-columns:230px minmax(0,1fr);align-items:center;gap:28px;
+ padding:16px;border:1px solid #9d293d;border-radius:8px;
+ background:linear-gradient(110deg,#310b17f2,#18080ef7 65%,#260a13);
+ box-shadow:0 18px 48px #000a,0 0 30px #e21d3615,inset 0 1px #ffffff12;
+ position:relative;overflow:hidden;
+}
+.susamaru-feature:before{content:"";position:absolute;inset:8px;border:1px solid #a93a4b55;pointer-events:none}
+.susamaru-image-wrap{height:220px;position:relative;overflow:hidden;border:1px solid #c34a5d;border-radius:5px;box-shadow:0 0 25px #e21d3628}
+.susamaru-image-wrap:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1a070de0,transparent 48%),linear-gradient(90deg,transparent 70%,#280a13aa)}
+.susamaru-image{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 30%;filter:saturate(.88) contrast(1.06)}
+.susamaru-copy{position:relative;padding:14px 22px 14px 0}
+.susamaru-label{color:#ff8793;font:10px Cinzel,serif;letter-spacing:.28em;text-transform:uppercase}
+.susamaru-copy h2{margin:10px 0 12px;padding:0;border:0;color:#ffe0df;font-size:clamp(23px,3vw,34px);text-align:left}
+.susamaru-copy p{max-width:650px;margin:0;color:#e3c7cc;line-height:1.9;font-size:13px}
+.susamaru-credit{display:inline-block;margin-top:15px;color:#ff9da5;font-size:10px;letter-spacing:.12em;text-decoration:none;border-bottom:1px solid #a83b50;padding-bottom:3px}
+.susamaru-credit:hover{color:#fff}
+@media(max-width:680px){
+ .susamaru-feature{grid-template-columns:1fr;gap:15px;padding:12px;margin-bottom:22px}
+ .susamaru-image-wrap{height:220px}
+ .susamaru-copy{padding:8px 10px 13px;text-align:center}
+ .susamaru-copy h2{text-align:center}
+ .susamaru-copy p{font-size:12px}
+}
+
 </style>
 </head>
 <body>
@@ -509,6 +537,17 @@ footer{padding:35px 12px 24px;text-align:center}
 </div>
 </header>
 <div class="wrap">
+<section class="susamaru-feature" aria-label="Inspiration visuelle : Susamaru">
+  <div class="susamaru-image-wrap">
+    <img class="susamaru-image" src="https://kimetsu.com/anime/risshihen/assets/img/story/09/01.jpg" alt="Susamaru, cheveux noirs aux pointes rouges et yeux dorés, tenant son temari dans une scène nocturne" loading="lazy">
+  </div>
+  <div class="susamaru-copy">
+    <div class="susamaru-label">Inspiration du pouvoir · Temari</div>
+    <h2>Susamaru</h2>
+    <p>Une présence malicieuse, un regard doré et l'emblématique temari. Cette illustration rend hommage à l'inspiration visuelle du pouvoir du Ballon et à l'univers qui accompagne le registre de Ryumei.</p>
+    <a class="susamaru-credit" href="https://kimetsu.com/anime/risshihen/story/?story=9" target="_blank" rel="noopener noreferrer">SOURCE OFFICIELLE · DEMON SLAYER</a>
+  </div>
+</section>
 <nav class="nav-shell" aria-label="Sommaire du registre">
 <div class="nav-title">REGISTRE · ACTIVITÉS</div>
 <div class="tabs" role="tablist">
