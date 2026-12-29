@@ -517,6 +517,28 @@ footer{padding:35px 12px 24px;text-align:center}
  .susamaru-copy p{font-size:12px}
 }
 
+
+/* Galerie visuelle Susamaru — sans légendes */
+.susamaru-gallery{
+ width:100%;max-width:1080px;margin:0 auto 30px;padding:13px;
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:220px;
+ gap:12px;border:1px solid #9d293d;border-radius:8px;
+ background:linear-gradient(135deg,#310b17f2,#12070cf7);
+ box-shadow:0 18px 48px #000a,0 0 30px #e21d3615;
+}
+.susamaru-gallery img{
+ width:100%;height:100%;display:block;object-fit:cover;object-position:center;
+ border:1px solid #a93a4b;border-radius:5px;
+ box-shadow:0 7px 20px #0008;transition:transform .28s ease,filter .28s ease,border-color .28s ease;
+}
+.susamaru-gallery img:first-child{grid-row:span 2}
+.susamaru-gallery img:hover{transform:scale(1.025);filter:brightness(1.12) saturate(1.08);border-color:#ff7180}
+@media(max-width:720px){
+ .susamaru-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px;gap:8px;padding:9px}
+ .susamaru-gallery img:first-child{grid-row:span 1}
+}
+@media(max-width:430px){.susamaru-gallery{grid-auto-rows:140px}}
+
 </style>
 </head>
 <body>
@@ -537,16 +559,12 @@ footer{padding:35px 12px 24px;text-align:center}
 </div>
 </header>
 <div class="wrap">
-<section class="susamaru-feature" aria-label="Inspiration visuelle : Susamaru">
-  <div class="susamaru-image-wrap">
-    <img class="susamaru-image" src="https://kimetsu.com/anime/risshihen/assets/img/story/09/01.jpg" alt="Susamaru, cheveux noirs aux pointes rouges et yeux dorés, tenant son temari dans une scène nocturne" loading="lazy">
-  </div>
-  <div class="susamaru-copy">
-    <div class="susamaru-label">Inspiration du pouvoir · Temari</div>
-    <h2>Susamaru</h2>
-    <p>Une présence malicieuse, un regard doré et l'emblématique temari. Cette illustration rend hommage à l'inspiration visuelle du pouvoir du Ballon et à l'univers qui accompagne le registre de Ryumei.</p>
-    <a class="susamaru-credit" href="https://kimetsu.com/anime/risshihen/story/?story=9" target="_blank" rel="noopener noreferrer">SOURCE OFFICIELLE · DEMON SLAYER</a>
-  </div>
+<section class="susamaru-gallery" aria-label="Susamaru lançant ses temari">
+  <img src="https://wallpapercave.com/wp/wp5243559.png" alt="Susamaru avec ses temari" loading="lazy">
+  <img src="https://img.animanch.com/2019/07/69759f18.jpg" alt="Susamaru préparant son lancer" loading="lazy">
+  <img src="https://static.actugaming.net/media/2021/11/Demon-Slayer-Hinokami-Chronicles-Jump_11-11-21.jpg" alt="Susamaru en pleine attaque avec ses temari" loading="lazy">
+  <img src="https://s1.dmcdn.net/v/TQ7k81XcvcNwopbgD/x1080" alt="Susamaru lançant plusieurs temari" loading="lazy">
+  <img src="https://a.storyblok.com/f/178900/1920x2280/639f086df4/704225513f8d2d182d8d67b9b7c928421636977833_main.jpg/m/filters%3Aquality%2895%29format%28webp%29" alt="Susamaru en posture de combat avec ses ballons" loading="lazy">
 </section>
 <nav class="nav-shell" aria-label="Sommaire du registre">
 <div class="nav-title">REGISTRE · ACTIVITÉS</div>
