@@ -264,6 +264,121 @@ strong{color:#f2d995}
 footer{color:#c8ad70;letter-spacing:.28em}
 @media(max-width:560px){.hero{min-height:370px}.hero-inner:after{letter-spacing:7px}.panel:after{right:18px;top:15px;font-size:14px}.card:hover{transform:none}}
 
+
+/* Nouvelle direction artistique — rouge sang et temari démoniaques */
+:root{--blood:#8f071b;--blood-hot:#e21d36;--blood-deep:#26050d;--blood-light:#ff5261;--gold:#e4bd70}
+body{
+ background:
+  radial-gradient(ellipse at 50% 4%,#b20e292e,transparent 42%),
+  radial-gradient(ellipse at 4% 60%,#8d071d2c,transparent 34%),
+  radial-gradient(ellipse at 96% 78%,#a20a2425,transparent 32%),
+  linear-gradient(145deg,#090609 0%,#21070e 48%,#10070a 100%);
+}
+body:before{
+ opacity:.17;background-image:radial-gradient(#ff6572 0.7px,transparent 1px);
+ background-size:31px 31px;
+}
+body:after{
+ opacity:.34;
+ background:
+  radial-gradient(ellipse at 18% 25%,transparent 0 12%,#f02a4628 12.2% 12.5%,transparent 12.8% 23%,#f02a4617 23.2% 23.5%,transparent 23.8%),
+  radial-gradient(ellipse at 82% 72%,transparent 0 16%,#f02a4624 16.2% 16.5%,transparent 16.8% 29%,#f02a4614 29.2% 29.5%,transparent 29.8%);
+}
+.hero{isolation:isolate;overflow:hidden}
+.hero:before,.hero:after{
+ border-color:#e42a48aa;
+ box-shadow:inset 0 0 55px #ec173733,0 0 65px #e20d3038;
+}
+.hero:before{
+ background:radial-gradient(circle at 35% 30%,#ffd1d577,transparent 17%),radial-gradient(circle at 65% 70%,#d20c30aa,transparent 58%,#5b071b66);
+}
+.hero:after{
+ background:radial-gradient(circle at 30% 25%,#ffe1e477,transparent 18%),radial-gradient(circle at 65% 70%,#c5092d99,transparent 60%);
+}
+.hero-inner{
+ z-index:2;border-color:#a92b40;
+ background:linear-gradient(145deg,#280a12f2,#12080cf5 65%,#310812);
+ box-shadow:0 28px 90px #000d,0 0 55px #df153122,inset 0 0 70px #df153112;
+}
+.hero-inner:before{border-color:#b83a4d77}
+.hero-inner:after{background:transparent;color:#ff8790;text-shadow:0 0 14px #f52a4888}
+h1{
+ background:linear-gradient(180deg,#ffe1df,#ff6672 42%,#b90b2a 78%,#650617);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 5px 18px #e3153b55);
+}
+.eyebrow,.panel>.kicker{color:#ff9ca4}
+.motto{color:#ff7a87}
+.identity span{border-color:#9c293d;background:#2c0912;color:#ffd9d9}
+.nav-shell{border-color:#a62b41;background:#15070dee;box-shadow:0 16px 42px #000c,0 0 25px #e00c3020}
+.nav-title{color:#ff8c98}
+.tab{border-color:#702031;background:linear-gradient(180deg,#310d18,#1a080e);color:#f0cbd0}
+.tab:hover,.tab[aria-selected=true]{border-color:#ff6577;background:linear-gradient(180deg,#641326,#350b17);box-shadow:inset 0 -2px #f54b61,0 4px 18px #e20d3033;color:#fff0ef}
+.panel{
+ border-color:#9d293d;
+ background:linear-gradient(145deg,#260b13f7,#12080dfb);
+ box-shadow:0 26px 75px #000c,inset 0 0 70px #d20d2b14;
+}
+.panel:before{border-color:#8f273a66}
+.panel:after{color:#f35a6b;text-shadow:0 0 15px #e21d36}
+.panel h2{color:#ffd0d0;border-bottom-color:#8f263b}
+.panel>h3{color:#ff9da5;border-bottom-color:#712033}
+.panel>h3:before{background:#ff5268;box-shadow:0 0 13px #ff334f}
+.panel>p{color:#e6cdd0}
+strong{color:#ff9ba5}
+.section-lead{
+ border-color:#762236;border-left-color:#ed354f;
+ background:linear-gradient(110deg,#45101fbb,#210a12f2);
+}
+.section-lead p{color:#f0d7d9}
+.card{
+ border-color:#78263a;
+ background:linear-gradient(145deg,#3b101e,#1b080f);
+ box-shadow:inset 0 1px #fff2,0 12px 25px #0006;
+}
+.card:before{border-color:#c54a5c3d}
+.card .num{color:#ff7785}
+.card b{color:#ffe0df}
+.card p{color:#e2c2c7}
+.card:hover{border-color:#f05a6c;box-shadow:inset 0 1px #fff2,0 17px 32px #0008,0 0 24px #e20d3030}
+li{border-color:#642033;border-left-color:#ed354f;background:linear-gradient(100deg,#350e1b,#1e0911);color:#f0d5d8}
+.quote{border-color:#86263b;border-left-color:#ff5268;background:linear-gradient(100deg,#4a1020,#270b14);color:#ffe0e0}
+.note{border-color:#79253a;background:#1d0910;color:#e5bfc4}
+footer{border-color:#772337;color:#df8790}
+.temari-scene{position:absolute;inset:0;z-index:1;pointer-events:none}
+.temari-ball{
+ position:absolute;display:block;border-radius:50%;
+ border:1px solid #ff9aa1;
+ background:
+  radial-gradient(circle at 31% 24%,#fff0e8 0 2%,#ffb0ac 4%,transparent 19%),
+  repeating-conic-gradient(from 12deg at 50% 50%,#f34b5b 0deg 9deg,#6f071b 9deg 17deg,#d71938 17deg 25deg,#4b0615 25deg 31deg),
+  radial-gradient(circle,#e92c48 0 42%,#4a0716 78%);
+ box-shadow:inset -13px -18px 25px #21030bbd,inset 5px 5px 12px #fff3,0 0 28px #ed173b55,0 15px 32px #0009;
+ opacity:.9;
+}
+.temari-ball:before{
+ content:"";position:absolute;inset:12%;border-radius:50%;
+ background:
+  repeating-linear-gradient(45deg,transparent 0 7px,#ffd0c933 8px 10px,transparent 11px 17px),
+  repeating-linear-gradient(-45deg,transparent 0 7px,#4b061b99 8px 10px,transparent 11px 17px);
+ border:1px solid #ffb0ad88;transform:rotate(18deg);
+}
+.temari-ball:after{
+ content:"✿";position:absolute;inset:0;display:grid;place-items:center;
+ color:#ffd2c9;font-size:clamp(18px,2.4vw,30px);
+ text-shadow:0 0 9px #ffccd0,0 0 22px #ff334f;
+}
+.temari-one{width:142px;height:142px;left:5%;top:48%;animation:temariFloat 8s ease-in-out infinite}
+.temari-two{width:94px;height:94px;right:8%;top:26%;animation:temariFloat 10s ease-in-out -3s infinite}
+.temari-three{width:62px;height:62px;right:19%;bottom:8%;animation:temariFloat 7s ease-in-out -1s infinite}
+@keyframes temariFloat{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-17px) rotate(10deg)}}
+@media(max-width:760px){
+ .temari-one{width:78px;height:78px;left:1%;top:12%;opacity:.55}
+ .temari-two{width:62px;height:62px;right:1%;top:15%;opacity:.6}
+ .temari-three{display:none}
+}
+@media(prefers-reduced-motion:reduce){.temari-ball{animation:none}}
+
 </style>
 </head>
 <body>
@@ -276,6 +391,11 @@ footer{color:#c8ad70;letter-spacing:.28em}
 <div class="motto">« La valeur se démontre par les actes, jour après jour. »</div>
 <div class="identity"><span>Ryumei</span><span>Ordre démoniaque</span><span>Rapport d'activité</span></div>
 </div>
+</div>
+<div class="temari-scene" aria-hidden="true">
+  <span class="temari-ball temari-one"></span>
+  <span class="temari-ball temari-two"></span>
+  <span class="temari-ball temari-three"></span>
 </div>
 </header>
 <div class="wrap">
